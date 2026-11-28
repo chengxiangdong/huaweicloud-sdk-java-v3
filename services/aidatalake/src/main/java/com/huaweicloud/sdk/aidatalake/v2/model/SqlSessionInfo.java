@@ -20,7 +20,7 @@ public class SqlSessionInfo {
     @JsonInclude(JsonInclude.Include.NON_NULL)
     @JsonProperty(value = "status")
 
-    private SqlSessionStatusAdmin status;
+    private SqlSessionStatus status;
 
     @JsonInclude(JsonInclude.Include.NON_NULL)
     @JsonProperty(value = "create_time")
@@ -49,7 +49,7 @@ public class SqlSessionInfo {
         this.sessionId = sessionId;
     }
 
-    public SqlSessionInfo withStatus(SqlSessionStatusAdmin status) {
+    public SqlSessionInfo withStatus(SqlSessionStatus status) {
         this.status = status;
         return this;
     }
@@ -58,11 +58,11 @@ public class SqlSessionInfo {
      * Get status
      * @return status
      */
-    public SqlSessionStatusAdmin getStatus() {
+    public SqlSessionStatus getStatus() {
         return status;
     }
 
-    public void setStatus(SqlSessionStatusAdmin status) {
+    public void setStatus(SqlSessionStatus status) {
         this.status = status;
     }
 

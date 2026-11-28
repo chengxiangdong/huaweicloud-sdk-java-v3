@@ -25,11 +25,6 @@ public class SecurityReportContentResponseReportContentInfoTopAttackedUrlsInfoLi
 
     private String host;
 
-    @JsonInclude(JsonInclude.Include.NON_NULL)
-    @JsonProperty(value = "web_tag")
-
-    private String webTag;
-
     public SecurityReportContentResponseReportContentInfoTopAttackedUrlsInfoList withKey(String key) {
         this.key = key;
         return this;
@@ -81,23 +76,6 @@ public class SecurityReportContentResponseReportContentInfoTopAttackedUrlsInfoLi
         this.host = host;
     }
 
-    public SecurityReportContentResponseReportContentInfoTopAttackedUrlsInfoList withWebTag(String webTag) {
-        this.webTag = webTag;
-        return this;
-    }
-
-    /**
-     * **参数解释：** 域名的Web标签。 **约束限制：** 不涉及 **取值范围：** 不涉及 **默认取值：** 不涉及
-     * @return webTag
-     */
-    public String getWebTag() {
-        return webTag;
-    }
-
-    public void setWebTag(String webTag) {
-        this.webTag = webTag;
-    }
-
     @Override
     public boolean equals(java.lang.Object obj) {
         if (this == obj) {
@@ -109,12 +87,12 @@ public class SecurityReportContentResponseReportContentInfoTopAttackedUrlsInfoLi
         SecurityReportContentResponseReportContentInfoTopAttackedUrlsInfoList that =
             (SecurityReportContentResponseReportContentInfoTopAttackedUrlsInfoList) obj;
         return Objects.equals(this.key, that.key) && Objects.equals(this.num, that.num)
-            && Objects.equals(this.host, that.host) && Objects.equals(this.webTag, that.webTag);
+            && Objects.equals(this.host, that.host);
     }
 
     @Override
     public int hashCode() {
-        return Objects.hash(key, num, host, webTag);
+        return Objects.hash(key, num, host);
     }
 
     @Override
@@ -124,7 +102,6 @@ public class SecurityReportContentResponseReportContentInfoTopAttackedUrlsInfoLi
         sb.append("    key: ").append(toIndentedString(key)).append("\n");
         sb.append("    num: ").append(toIndentedString(num)).append("\n");
         sb.append("    host: ").append(toIndentedString(host)).append("\n");
-        sb.append("    webTag: ").append(toIndentedString(webTag)).append("\n");
         sb.append("}");
         return sb.toString();
     }

@@ -15,63 +15,41 @@ import java.util.function.Consumer;
 public class ListAllTypeInstancesResponse extends SdkResponse {
 
     @JsonInclude(JsonInclude.Include.NON_NULL)
-    @JsonProperty(value = "instances")
+    @JsonProperty(value = "entry_names")
 
-    private List<DasCommonInstanceDto> instances = null;
+    private List<String> entryNames = null;
 
-    @JsonInclude(JsonInclude.Include.NON_NULL)
-    @JsonProperty(value = "total_count")
-
-    private Long totalCount;
-
-    public ListAllTypeInstancesResponse withInstances(List<DasCommonInstanceDto> instances) {
-        this.instances = instances;
+    public ListAllTypeInstancesResponse withEntryNames(List<String> entryNames) {
+        this.entryNames = entryNames;
         return this;
     }
 
-    public ListAllTypeInstancesResponse addInstancesItem(DasCommonInstanceDto instancesItem) {
-        if (this.instances == null) {
-            this.instances = new ArrayList<>();
+    public ListAllTypeInstancesResponse addEntryNamesItem(String entryNamesItem) {
+        if (this.entryNames == null) {
+            this.entryNames = new ArrayList<>();
         }
-        this.instances.add(instancesItem);
+        this.entryNames.add(entryNamesItem);
         return this;
     }
 
-    public ListAllTypeInstancesResponse withInstances(Consumer<List<DasCommonInstanceDto>> instancesSetter) {
-        if (this.instances == null) {
-            this.instances = new ArrayList<>();
+    public ListAllTypeInstancesResponse withEntryNames(Consumer<List<String>> entryNamesSetter) {
+        if (this.entryNames == null) {
+            this.entryNames = new ArrayList<>();
         }
-        instancesSetter.accept(this.instances);
+        entryNamesSetter.accept(this.entryNames);
         return this;
     }
 
     /**
-     * 实例列表
-     * @return instances
+     * 错误信息条件列表
+     * @return entryNames
      */
-    public List<DasCommonInstanceDto> getInstances() {
-        return instances;
+    public List<String> getEntryNames() {
+        return entryNames;
     }
 
-    public void setInstances(List<DasCommonInstanceDto> instances) {
-        this.instances = instances;
-    }
-
-    public ListAllTypeInstancesResponse withTotalCount(Long totalCount) {
-        this.totalCount = totalCount;
-        return this;
-    }
-
-    /**
-     * 总记录数
-     * @return totalCount
-     */
-    public Long getTotalCount() {
-        return totalCount;
-    }
-
-    public void setTotalCount(Long totalCount) {
-        this.totalCount = totalCount;
+    public void setEntryNames(List<String> entryNames) {
+        this.entryNames = entryNames;
     }
 
     @Override
@@ -83,20 +61,19 @@ public class ListAllTypeInstancesResponse extends SdkResponse {
             return false;
         }
         ListAllTypeInstancesResponse that = (ListAllTypeInstancesResponse) obj;
-        return Objects.equals(this.instances, that.instances) && Objects.equals(this.totalCount, that.totalCount);
+        return Objects.equals(this.entryNames, that.entryNames);
     }
 
     @Override
     public int hashCode() {
-        return Objects.hash(instances, totalCount);
+        return Objects.hash(entryNames);
     }
 
     @Override
     public String toString() {
         StringBuilder sb = new StringBuilder();
         sb.append("class ListAllTypeInstancesResponse {\n");
-        sb.append("    instances: ").append(toIndentedString(instances)).append("\n");
-        sb.append("    totalCount: ").append(toIndentedString(totalCount)).append("\n");
+        sb.append("    entryNames: ").append(toIndentedString(entryNames)).append("\n");
         sb.append("}");
         return sb.toString();
     }

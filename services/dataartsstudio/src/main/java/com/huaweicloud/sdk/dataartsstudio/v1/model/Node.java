@@ -109,14 +109,19 @@ public class Node {
         public static final TypeEnum MAPREDUCE = new TypeEnum("MapReduce");
 
         /**
+         * Enum MRSFLINK for value: "MRSFlink"
+         */
+        public static final TypeEnum MRSFLINK = new TypeEnum("MRSFlink");
+
+        /**
          * Enum MRSFLINKJOB for value: "MRSFlinkJob"
          */
         public static final TypeEnum MRSFLINKJOB = new TypeEnum("MRSFlinkJob");
 
         /**
-         * Enum HETUENGINESQL for value: "HetuEngineSQL"
+         * Enum MRSHETUENGINE for value: "MRSHetuEngine"
          */
-        public static final TypeEnum HETUENGINESQL = new TypeEnum("HetuEngineSQL");
+        public static final TypeEnum MRSHETUENGINE = new TypeEnum("MRSHetuEngine");
 
         /**
          * Enum DATAMIGRATION for value: "DataMigration"
@@ -143,8 +148,9 @@ public class Node {
             map.put("SMN", SMN);
             map.put("MRSSpark", MRSSPARK);
             map.put("MapReduce", MAPREDUCE);
+            map.put("MRSFlink", MRSFLINK);
             map.put("MRSFlinkJob", MRSFLINKJOB);
-            map.put("HetuEngineSQL", HETUENGINESQL);
+            map.put("MRSHetuEngine", MRSHETUENGINE);
             map.put("DataMigration", DATAMIGRATION);
             return Collections.unmodifiableMap(map);
         }

@@ -17,19 +17,19 @@ public class ListConfsResponse extends SdkResponse {
     @JsonInclude(JsonInclude.Include.NON_NULL)
     @JsonProperty(value = "confs")
 
-    private List<ListConfsRespConfs> confs = null;
+    private List<Confs> confs = null;
 
     @JsonInclude(JsonInclude.Include.NON_NULL)
     @JsonProperty(value = "totalSize")
 
     private Integer totalSize;
 
-    public ListConfsResponse withConfs(List<ListConfsRespConfs> confs) {
+    public ListConfsResponse withConfs(List<Confs> confs) {
         this.confs = confs;
         return this;
     }
 
-    public ListConfsResponse addConfsItem(ListConfsRespConfs confsItem) {
+    public ListConfsResponse addConfsItem(Confs confsItem) {
         if (this.confs == null) {
             this.confs = new ArrayList<>();
         }
@@ -37,7 +37,7 @@ public class ListConfsResponse extends SdkResponse {
         return this;
     }
 
-    public ListConfsResponse withConfs(Consumer<List<ListConfsRespConfs>> confsSetter) {
+    public ListConfsResponse withConfs(Consumer<List<Confs>> confsSetter) {
         if (this.confs == null) {
             this.confs = new ArrayList<>();
         }
@@ -49,11 +49,11 @@ public class ListConfsResponse extends SdkResponse {
      * 配置文件列表。
      * @return confs
      */
-    public List<ListConfsRespConfs> getConfs() {
+    public List<Confs> getConfs() {
         return confs;
     }
 
-    public void setConfs(List<ListConfsRespConfs> confs) {
+    public void setConfs(List<Confs> confs) {
         this.confs = confs;
     }
 

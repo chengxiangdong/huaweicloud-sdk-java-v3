@@ -17,14 +17,14 @@ public class CheckParametersResponse extends SdkResponse {
     @JsonInclude(JsonInclude.Include.NON_NULL)
     @JsonProperty(value = "body")
 
-    private List<TaskCheckParameters> body = null;
+    private List<TaskCheckParamters> body = null;
 
-    public CheckParametersResponse withBody(List<TaskCheckParameters> body) {
+    public CheckParametersResponse withBody(List<TaskCheckParamters> body) {
         this.body = body;
         return this;
     }
 
-    public CheckParametersResponse addBodyItem(TaskCheckParameters bodyItem) {
+    public CheckParametersResponse addBodyItem(TaskCheckParamters bodyItem) {
         if (this.body == null) {
             this.body = new ArrayList<>();
         }
@@ -32,7 +32,7 @@ public class CheckParametersResponse extends SdkResponse {
         return this;
     }
 
-    public CheckParametersResponse withBody(Consumer<List<TaskCheckParameters>> bodySetter) {
+    public CheckParametersResponse withBody(Consumer<List<TaskCheckParamters>> bodySetter) {
         if (this.body == null) {
             this.body = new ArrayList<>();
         }
@@ -44,11 +44,11 @@ public class CheckParametersResponse extends SdkResponse {
      * Get body
      * @return body
      */
-    public List<TaskCheckParameters> getBody() {
+    public List<TaskCheckParamters> getBody() {
         return body;
     }
 
-    public void setBody(List<TaskCheckParameters> body) {
+    public void setBody(List<TaskCheckParamters> body) {
         this.body = body;
     }
 

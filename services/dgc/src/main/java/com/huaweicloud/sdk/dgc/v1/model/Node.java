@@ -69,9 +69,9 @@ public class Node {
         public static final TypeEnum CSJOB = new TypeEnum("CSJob");
 
         /**
-         * Enum CLOUDTABLEMANAGER for value: "CloudTableManager"
+         * Enum CLOUDTABLEMANAGE for value: "CloudTableManage"
          */
-        public static final TypeEnum CLOUDTABLEMANAGER = new TypeEnum("CloudTableManager");
+        public static final TypeEnum CLOUDTABLEMANAGE = new TypeEnum("CloudTableManage");
 
         /**
          * Enum OBSMANAGER for value: "OBSManager"
@@ -109,19 +109,24 @@ public class Node {
         public static final TypeEnum DLISPARK = new TypeEnum("DLISpark");
 
         /**
+         * Enum MRSFLINK for value: "MRSFlink"
+         */
+        public static final TypeEnum MRSFLINK = new TypeEnum("MRSFlink");
+
+        /**
          * Enum MRSFLINKJOB for value: "MRSFlinkJob"
          */
         public static final TypeEnum MRSFLINKJOB = new TypeEnum("MRSFlinkJob");
 
         /**
-         * Enum HETUENGINESQL for value: "HetuEngineSQL"
+         * Enum MRSHETUENGINE for value: "MRSHetuEngine"
          */
-        public static final TypeEnum HETUENGINESQL = new TypeEnum("HetuEngineSQL");
+        public static final TypeEnum MRSHETUENGINE = new TypeEnum("MRSHetuEngine");
 
         /**
-         * Enum RDSSQL for value: "RDSSQL"
+         * Enum RDS_SQL for value: "RDS SQL"
          */
-        public static final TypeEnum RDSSQL = new TypeEnum("RDSSQL");
+        public static final TypeEnum RDS_SQL = new TypeEnum("RDS SQL");
 
         /**
          * Enum DATAMIGRATION for value: "DataMigration"
@@ -155,7 +160,7 @@ public class Node {
             map.put("CDMJob", CDMJOB);
             map.put("DISTransferTask", DISTRANSFERTASK);
             map.put("CSJob", CSJOB);
-            map.put("CloudTableManager", CLOUDTABLEMANAGER);
+            map.put("CloudTableManage", CLOUDTABLEMANAGE);
             map.put("OBSManager", OBSMANAGER);
             map.put("RESTAPI", RESTAPI);
             map.put("MachineLearning", MACHINELEARNING);
@@ -163,9 +168,10 @@ public class Node {
             map.put("MRSSpark", MRSSPARK);
             map.put("MapReduce", MAPREDUCE);
             map.put("DLISpark", DLISPARK);
+            map.put("MRSFlink", MRSFLINK);
             map.put("MRSFlinkJob", MRSFLINKJOB);
-            map.put("HetuEngineSQL", HETUENGINESQL);
-            map.put("RDSSQL", RDSSQL);
+            map.put("MRSHetuEngine", MRSHETUENGINE);
+            map.put("RDS SQL", RDS_SQL);
             map.put("DataMigration", DATAMIGRATION);
             map.put("OneclickCDC", ONECLICKCDC);
             map.put("Dummy", DUMMY);

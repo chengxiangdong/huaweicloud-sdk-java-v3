@@ -116,11 +116,6 @@ public class ShowSparkSqlResponse extends SdkResponse {
 
     private List<SparkSqlLabelRes> labels = null;
 
-    @JsonInclude(JsonInclude.Include.NON_NULL)
-    @JsonProperty(value = "shared_spark_ui")
-
-    private SharedSparkUiInfo sharedSparkUi;
-
     public ShowSparkSqlResponse withEndpointName(String endpointName) {
         this.endpointName = endpointName;
         return this;
@@ -573,32 +568,6 @@ public class ShowSparkSqlResponse extends SdkResponse {
         this.labels = labels;
     }
 
-    public ShowSparkSqlResponse withSharedSparkUi(SharedSparkUiInfo sharedSparkUi) {
-        this.sharedSparkUi = sharedSparkUi;
-        return this;
-    }
-
-    public ShowSparkSqlResponse withSharedSparkUi(Consumer<SharedSparkUiInfo> sharedSparkUiSetter) {
-        if (this.sharedSparkUi == null) {
-            this.sharedSparkUi = new SharedSparkUiInfo();
-            sharedSparkUiSetter.accept(this.sharedSparkUi);
-        }
-
-        return this;
-    }
-
-    /**
-     * Get sharedSparkUi
-     * @return sharedSparkUi
-     */
-    public SharedSparkUiInfo getSharedSparkUi() {
-        return sharedSparkUi;
-    }
-
-    public void setSharedSparkUi(SharedSparkUiInfo sharedSparkUi) {
-        this.sharedSparkUi = sharedSparkUi;
-    }
-
     @Override
     public boolean equals(java.lang.Object obj) {
         if (this == obj) {
@@ -620,7 +589,7 @@ public class ShowSparkSqlResponse extends SdkResponse {
             && Objects.equals(this.timeout, that.timeout) && Objects.equals(this.logUrl, that.logUrl)
             && Objects.equals(this.createTime, that.createTime) && Objects.equals(this.startTime, that.startTime)
             && Objects.equals(this.endTime, that.endTime) && Objects.equals(this.createUser, that.createUser)
-            && Objects.equals(this.labels, that.labels) && Objects.equals(this.sharedSparkUi, that.sharedSparkUi);
+            && Objects.equals(this.labels, that.labels);
     }
 
     @Override
@@ -644,8 +613,7 @@ public class ShowSparkSqlResponse extends SdkResponse {
             startTime,
             endTime,
             createUser,
-            labels,
-            sharedSparkUi);
+            labels);
     }
 
     @Override
@@ -672,7 +640,6 @@ public class ShowSparkSqlResponse extends SdkResponse {
         sb.append("    endTime: ").append(toIndentedString(endTime)).append("\n");
         sb.append("    createUser: ").append(toIndentedString(createUser)).append("\n");
         sb.append("    labels: ").append(toIndentedString(labels)).append("\n");
-        sb.append("    sharedSparkUi: ").append(toIndentedString(sharedSparkUi)).append("\n");
         sb.append("}");
         return sb.toString();
     }

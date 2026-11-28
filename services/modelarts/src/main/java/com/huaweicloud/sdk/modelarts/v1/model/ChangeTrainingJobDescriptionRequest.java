@@ -19,7 +19,7 @@ public class ChangeTrainingJobDescriptionRequest {
     @JsonInclude(JsonInclude.Include.NON_NULL)
     @JsonProperty(value = "body")
 
-    private JobUpdateRequestBody body;
+    private JobDescription body;
 
     public ChangeTrainingJobDescriptionRequest withTrainingJobId(String trainingJobId) {
         this.trainingJobId = trainingJobId;
@@ -38,14 +38,14 @@ public class ChangeTrainingJobDescriptionRequest {
         this.trainingJobId = trainingJobId;
     }
 
-    public ChangeTrainingJobDescriptionRequest withBody(JobUpdateRequestBody body) {
+    public ChangeTrainingJobDescriptionRequest withBody(JobDescription body) {
         this.body = body;
         return this;
     }
 
-    public ChangeTrainingJobDescriptionRequest withBody(Consumer<JobUpdateRequestBody> bodySetter) {
+    public ChangeTrainingJobDescriptionRequest withBody(Consumer<JobDescription> bodySetter) {
         if (this.body == null) {
-            this.body = new JobUpdateRequestBody();
+            this.body = new JobDescription();
             bodySetter.accept(this.body);
         }
 
@@ -56,11 +56,11 @@ public class ChangeTrainingJobDescriptionRequest {
      * Get body
      * @return body
      */
-    public JobUpdateRequestBody getBody() {
+    public JobDescription getBody() {
         return body;
     }
 
-    public void setBody(JobUpdateRequestBody body) {
+    public void setBody(JobDescription body) {
         this.body = body;
     }
 

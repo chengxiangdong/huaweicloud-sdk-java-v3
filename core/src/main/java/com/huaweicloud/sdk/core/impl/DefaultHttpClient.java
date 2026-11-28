@@ -119,7 +119,7 @@ public class DefaultHttpClient implements HttpClient {
             clientBuilder.eventListener(httpConfig.getEventListener());
         }
 
-        clientBuilder.connectTimeout(httpConfig.getConnectionTimeout(), TimeUnit.SECONDS)
+        clientBuilder.connectTimeout(httpConfig.getConnectionTimeout(), httpConfig.getTimeUnit())
                 .readTimeout(httpConfig.getReadTimeout(), TimeUnit.SECONDS);
 
         if (httpConfig.getSSLSocketFactory() != null && httpConfig.getX509TrustManager() != null) {

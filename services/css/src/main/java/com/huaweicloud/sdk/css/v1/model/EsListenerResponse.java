@@ -29,7 +29,7 @@ public class EsListenerResponse {
     @JsonInclude(JsonInclude.Include.NON_NULL)
     @JsonProperty(value = "protocol_port")
 
-    private Integer protocolPort;
+    private String protocolPort;
 
     @JsonInclude(JsonInclude.Include.NON_NULL)
     @JsonProperty(value = "default_tls_container_ref")
@@ -97,7 +97,7 @@ public class EsListenerResponse {
         this.name = name;
     }
 
-    public EsListenerResponse withProtocolPort(Integer protocolPort) {
+    public EsListenerResponse withProtocolPort(String protocolPort) {
         this.protocolPort = protocolPort;
         return this;
     }
@@ -106,11 +106,11 @@ public class EsListenerResponse {
      * 监听器的前端监听端口。
      * @return protocolPort
      */
-    public Integer getProtocolPort() {
+    public String getProtocolPort() {
         return protocolPort;
     }
 
-    public void setProtocolPort(Integer protocolPort) {
+    public void setProtocolPort(String protocolPort) {
         this.protocolPort = protocolPort;
     }
 

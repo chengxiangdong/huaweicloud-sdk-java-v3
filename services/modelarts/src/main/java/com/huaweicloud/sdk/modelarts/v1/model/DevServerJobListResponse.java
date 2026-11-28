@@ -48,12 +48,12 @@ public class DevServerJobListResponse {
     @JsonInclude(JsonInclude.Include.NON_NULL)
     @JsonProperty(value = "create_at")
 
-    private Long createAt;
+    private String createAt;
 
     @JsonInclude(JsonInclude.Include.NON_NULL)
     @JsonProperty(value = "update_at")
 
-    private Long updateAt;
+    private String updateAt;
 
     public DevServerJobListResponse withId(String id) {
         this.id = id;
@@ -174,7 +174,7 @@ public class DevServerJobListResponse {
         this.abnormalCount = abnormalCount;
     }
 
-    public DevServerJobListResponse withCreateAt(Long createAt) {
+    public DevServerJobListResponse withCreateAt(String createAt) {
         this.createAt = createAt;
         return this;
     }
@@ -183,15 +183,15 @@ public class DevServerJobListResponse {
      * **参数解释**：创建时间。 **取值范围**：不涉及。
      * @return createAt
      */
-    public Long getCreateAt() {
+    public String getCreateAt() {
         return createAt;
     }
 
-    public void setCreateAt(Long createAt) {
+    public void setCreateAt(String createAt) {
         this.createAt = createAt;
     }
 
-    public DevServerJobListResponse withUpdateAt(Long updateAt) {
+    public DevServerJobListResponse withUpdateAt(String updateAt) {
         this.updateAt = updateAt;
         return this;
     }
@@ -200,11 +200,11 @@ public class DevServerJobListResponse {
      * **参数解释**：更新时间。 **取值范围**：不涉及。
      * @return updateAt
      */
-    public Long getUpdateAt() {
+    public String getUpdateAt() {
         return updateAt;
     }
 
-    public void setUpdateAt(Long updateAt) {
+    public void setUpdateAt(String updateAt) {
         this.updateAt = updateAt;
     }
 

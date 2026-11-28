@@ -36,7 +36,7 @@ public class TaskAdvancedSettings {
     }
 
     /**
-     * **参数解释：** 高级配置对应的名称。 **取值范围：** 不涉及。
+     * 高级选项对应的名称
      * @return key
      */
     public String getKey() {
@@ -53,7 +53,7 @@ public class TaskAdvancedSettings {
     }
 
     /**
-     * **参数解释：** 高级配置对应的取值。 **取值范围：** 不涉及。
+     * 高级选项对应的取值
      * @return value
      */
     public String getValue() {
@@ -70,7 +70,7 @@ public class TaskAdvancedSettings {
     }
 
     /**
-     * **参数解释：** 高级配置对应的可选项。 **取值范围：** 不涉及。
+     * 高级选项对应的可选项
      * @return optionValue
      */
     public String getOptionValue() {
@@ -87,7 +87,7 @@ public class TaskAdvancedSettings {
     }
 
     /**
-     * **参数解释：** 高级配置对应的中文描述。 **取值范围：** 不涉及。
+     * 高级选项对应的中文描述
      * @return description
      */
     public String getDescription() {

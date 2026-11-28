@@ -7,7 +7,6 @@ import com.huaweicloud.sdk.core.http.HttpRequestDef;
 import com.huaweicloud.sdk.core.http.LocationType;
 import com.huaweicloud.sdk.modelarts.v1.model.AcceptScheduledEventRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.AcceptScheduledEventResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.AgencyRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.Algorithm;
 import com.huaweicloud.sdk.modelarts.v1.model.AttachDevServerPortRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.AttachDevServerPortResponse;
@@ -17,7 +16,6 @@ import com.huaweicloud.sdk.modelarts.v1.model.AttachDevServerVolumeResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.AttachDynamicStorageRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.AttachDynamicStorageResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.AttachServerVolumeRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.AuthGrantRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.AuthorizationRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.BatchBindApiKeyRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.BatchBindInferApiKeysRequest;
@@ -27,8 +25,6 @@ import com.huaweicloud.sdk.modelarts.v1.model.BatchBindPoolNodesRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.BatchBindPoolNodesResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.BatchCreatePoolTagsRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.BatchCreatePoolTagsResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.BatchCreateServiceOpensRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.BatchCreateServiceOpensResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.BatchDeleteInferIntranetConnectionsRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.BatchDeleteInferIntranetConnectionsResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.BatchDeleteInferServicesRequest;
@@ -96,8 +92,6 @@ import com.huaweicloud.sdk.modelarts.v1.model.CreateAlgorithmVersionToGalleryBod
 import com.huaweicloud.sdk.modelarts.v1.model.CreateAlgorithmVersionToGalleryRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.CreateAlgorithmVersionToGalleryResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.CreateApiKeyReq;
-import com.huaweicloud.sdk.modelarts.v1.model.CreateAuthGrantRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.CreateAuthGrantResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.CreateAuthorizationRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.CreateAuthorizationResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.CreateDevServerJobRequest;
@@ -108,8 +102,6 @@ import com.huaweicloud.sdk.modelarts.v1.model.CreateHpaRequestBody;
 import com.huaweicloud.sdk.modelarts.v1.model.CreateHraRequestBody;
 import com.huaweicloud.sdk.modelarts.v1.model.CreateHyperClusterRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.CreateHyperClusterResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.CreateHyperinstanceGroupRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.CreateHyperinstanceGroupResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.CreateHyperinstanceTagsRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.CreateHyperinstanceTagsResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.CreateImageRequest;
@@ -194,8 +186,6 @@ import com.huaweicloud.sdk.modelarts.v1.model.DeleteDevServerRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.DeleteDevServerResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.DeleteHyperClusterRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.DeleteHyperClusterResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.DeleteHyperinstanceGroupRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.DeleteHyperinstanceGroupResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.DeleteHyperinstanceRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.DeleteHyperinstanceResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.DeleteHyperinstanceTagsRequest;
@@ -274,8 +264,6 @@ import com.huaweicloud.sdk.modelarts.v1.model.GetDevServerOperationRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.GetDevServerOperationResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.GetHyperClusterRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.GetHyperClusterResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.GetHyperinstanceGroupRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.GetHyperinstanceGroupResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.GetHyperinstanceOperationRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.GetHyperinstanceOperationResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.GetHyperinstanceRequest;
@@ -288,8 +276,6 @@ import com.huaweicloud.sdk.modelarts.v1.model.GroupConfig;
 import com.huaweicloud.sdk.modelarts.v1.model.GroupConfigUpdateRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.HyperClusterCreateRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.HyperinstanceClustersCapacityRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.HyperinstanceGroupCreateRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.HyperinstanceGroupsCapacityRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ImageCreateReq;
 import com.huaweicloud.sdk.modelarts.v1.model.ImageRegRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ImageSaveJob;
@@ -298,8 +284,8 @@ import com.huaweicloud.sdk.modelarts.v1.model.IntranetConnectionModifyRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.IntranetConnectionRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.Job;
 import com.huaweicloud.sdk.modelarts.v1.model.JobActionType;
+import com.huaweicloud.sdk.modelarts.v1.model.JobDescription;
 import com.huaweicloud.sdk.modelarts.v1.model.JobSearches;
-import com.huaweicloud.sdk.modelarts.v1.model.JobUpdateRequestBody;
 import com.huaweicloud.sdk.modelarts.v1.model.LeaseReq;
 import com.huaweicloud.sdk.modelarts.v1.model.ListAlgorithmsRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ListAlgorithmsResponse;
@@ -341,12 +327,6 @@ import com.huaweicloud.sdk.modelarts.v1.model.ListHyperClusterRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ListHyperClusterResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.ListHyperinstanceClustersCapacityRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ListHyperinstanceClustersCapacityResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.ListHyperinstanceGroupRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.ListHyperinstanceGroupResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.ListHyperinstanceGroupsCapacityRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.ListHyperinstanceGroupsCapacityResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.ListHyperinstanceServersRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.ListHyperinstanceServersResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.ListHyperinstancesRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ListHyperinstancesResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.ListImageGroupRequest;
@@ -405,8 +385,6 @@ import com.huaweicloud.sdk.modelarts.v1.model.ListResourceFlavorsRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ListResourceFlavorsResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.ListScheduledEventsRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ListScheduledEventsResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.ListServiceStatusesRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.ListServiceStatusesResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.ListTrainingExperimentsRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ListTrainingExperimentsResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.ListTrainingJobEventsRequest;
@@ -442,7 +420,6 @@ import com.huaweicloud.sdk.modelarts.v1.model.ModifyTrainingQuotasResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.NetworkCreationRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.NetworkUpdateRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.NodeBatchMigrationRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.NodeconfigUpdate;
 import com.huaweicloud.sdk.modelarts.v1.model.NodesDeletionRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.NotebookCreateRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.NotebookUpdateRequest;
@@ -450,8 +427,6 @@ import com.huaweicloud.sdk.modelarts.v1.model.NotifyTrainingJobInformationReques
 import com.huaweicloud.sdk.modelarts.v1.model.NotifyTrainingJobInformationResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.PatchNetworkRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.PatchNetworkResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.PatchNodeConfigRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.PatchNodeConfigResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.PatchNodePoolRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.PatchNodePoolRequestBody;
 import com.huaweicloud.sdk.modelarts.v1.model.PatchNodePoolResponse;
@@ -488,14 +463,11 @@ import com.huaweicloud.sdk.modelarts.v1.model.ServerOsRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ServerRoceNetworkRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ServerScaleDownRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ServerStartRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.ServiceBatchOpenRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ServiceCreateRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ServicePodEventResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.ServiceUpdateRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ShowAlgorithmByUuidRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ShowAlgorithmByUuidResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.ShowAuthGrantRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.ShowAuthGrantResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.ShowAuthmodeDetailRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ShowAuthmodeDetailResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.ShowAutoSearchParamAnalysisResultPathRequest;
@@ -661,8 +633,6 @@ import com.huaweicloud.sdk.modelarts.v1.model.SyncImageRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.SyncImageResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.TagRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.TaskHistory;
-import com.huaweicloud.sdk.modelarts.v1.model.UnbindDevServerPublicIPRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.UnbindDevServerPublicIPResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.UnbindInferApiKeyRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.UnbindInferApiKeyResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.UpdateAuthModeRequest;
@@ -711,8 +681,6 @@ import com.huaweicloud.sdk.modelarts.v1.model.ValidateAuthorizationRequestBody;
 import com.huaweicloud.sdk.modelarts.v1.model.ValidateAuthorizationResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.ValidateTrainingJobNameRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ValidateTrainingJobNameResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.VerifyAgencyRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.VerifyAgencyResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.WorkflowExecution;
 import com.huaweicloud.sdk.modelarts.v1.model.WorkflowMainServiceAuthReq;
 import com.huaweicloud.sdk.modelarts.v1.model.WorkflowParam;
@@ -942,29 +910,6 @@ public class ModelArtsMeta {
             FieldExistence.NON_NULL_NON_EMPTY,
             TypeCasts.uncheckedConversion(CreateTagRequest.class),
             f -> f.withMarshaller(BatchCreatePoolTagsRequest::getBody, BatchCreatePoolTagsRequest::setBody));
-
-        // response
-
-        return builder.build();
-    }
-
-    public static final HttpRequestDef<BatchCreateServiceOpensRequest, BatchCreateServiceOpensResponse> batchCreateServiceOpens =
-        genForBatchCreateServiceOpens();
-
-    private static HttpRequestDef<BatchCreateServiceOpensRequest, BatchCreateServiceOpensResponse> genForBatchCreateServiceOpens() {
-        // basic
-        HttpRequestDef.Builder<BatchCreateServiceOpensRequest, BatchCreateServiceOpensResponse> builder = HttpRequestDef
-            .builder(HttpMethod.POST, BatchCreateServiceOpensRequest.class, BatchCreateServiceOpensResponse.class)
-            .withName("BatchCreateServiceOpens")
-            .withUri("/v1/{project_id}/services/batch-open")
-            .withContentType("application/json");
-
-        // requests
-        builder.<ServiceBatchOpenRequest>withRequestField("body",
-            LocationType.Body,
-            FieldExistence.NON_NULL_NON_EMPTY,
-            TypeCasts.uncheckedConversion(ServiceBatchOpenRequest.class),
-            f -> f.withMarshaller(BatchCreateServiceOpensRequest::getBody, BatchCreateServiceOpensRequest::setBody));
 
         // response
 
@@ -1632,10 +1577,10 @@ public class ModelArtsMeta {
             TypeCasts.uncheckedConversion(String.class),
             f -> f.withMarshaller(ChangeTrainingJobDescriptionRequest::getTrainingJobId,
                 ChangeTrainingJobDescriptionRequest::setTrainingJobId));
-        builder.<JobUpdateRequestBody>withRequestField("body",
+        builder.<JobDescription>withRequestField("body",
             LocationType.Body,
             FieldExistence.NON_NULL_NON_EMPTY,
-            TypeCasts.uncheckedConversion(JobUpdateRequestBody.class),
+            TypeCasts.uncheckedConversion(JobDescription.class),
             f -> f.withMarshaller(ChangeTrainingJobDescriptionRequest::getBody,
                 ChangeTrainingJobDescriptionRequest::setBody));
 
@@ -1788,29 +1733,6 @@ public class ModelArtsMeta {
         return builder.build();
     }
 
-    public static final HttpRequestDef<CreateAuthGrantRequest, CreateAuthGrantResponse> createAuthGrant =
-        genForCreateAuthGrant();
-
-    private static HttpRequestDef<CreateAuthGrantRequest, CreateAuthGrantResponse> genForCreateAuthGrant() {
-        // basic
-        HttpRequestDef.Builder<CreateAuthGrantRequest, CreateAuthGrantResponse> builder =
-            HttpRequestDef.builder(HttpMethod.POST, CreateAuthGrantRequest.class, CreateAuthGrantResponse.class)
-                .withName("CreateAuthGrant")
-                .withUri("/v2/{project_id}/auth/grant")
-                .withContentType("application/json");
-
-        // requests
-        builder.<AuthGrantRequest>withRequestField("body",
-            LocationType.Body,
-            FieldExistence.NON_NULL_NON_EMPTY,
-            TypeCasts.uncheckedConversion(AuthGrantRequest.class),
-            f -> f.withMarshaller(CreateAuthGrantRequest::getBody, CreateAuthGrantRequest::setBody));
-
-        // response
-
-        return builder.build();
-    }
-
     public static final HttpRequestDef<CreateAuthorizationRequest, CreateAuthorizationResponse> createAuthorization =
         genForCreateAuthorization();
 
@@ -1897,30 +1819,6 @@ public class ModelArtsMeta {
             FieldExistence.NON_NULL_NON_EMPTY,
             TypeCasts.uncheckedConversion(HyperClusterCreateRequest.class),
             f -> f.withMarshaller(CreateHyperClusterRequest::getBody, CreateHyperClusterRequest::setBody));
-
-        // response
-
-        return builder.build();
-    }
-
-    public static final HttpRequestDef<CreateHyperinstanceGroupRequest, CreateHyperinstanceGroupResponse> createHyperinstanceGroup =
-        genForCreateHyperinstanceGroup();
-
-    private static HttpRequestDef<CreateHyperinstanceGroupRequest, CreateHyperinstanceGroupResponse> genForCreateHyperinstanceGroup() {
-        // basic
-        HttpRequestDef.Builder<CreateHyperinstanceGroupRequest, CreateHyperinstanceGroupResponse> builder =
-            HttpRequestDef
-                .builder(HttpMethod.POST, CreateHyperinstanceGroupRequest.class, CreateHyperinstanceGroupResponse.class)
-                .withName("CreateHyperinstanceGroup")
-                .withUri("/v1/{project_id}/dev-servers/hyperinstance/groups")
-                .withContentType("application/json;charset=UTF-8");
-
-        // requests
-        builder.<HyperinstanceGroupCreateRequest>withRequestField("body",
-            LocationType.Body,
-            FieldExistence.NON_NULL_NON_EMPTY,
-            TypeCasts.uncheckedConversion(HyperinstanceGroupCreateRequest.class),
-            f -> f.withMarshaller(CreateHyperinstanceGroupRequest::getBody, CreateHyperinstanceGroupRequest::setBody));
 
         // response
 
@@ -2596,38 +2494,6 @@ public class ModelArtsMeta {
             String.class,
             f -> f.withMarshaller(DeleteHyperinstanceResponse::getXRequestId,
                 DeleteHyperinstanceResponse::setXRequestId));
-        return builder.build();
-    }
-
-    public static final HttpRequestDef<DeleteHyperinstanceGroupRequest, DeleteHyperinstanceGroupResponse> deleteHyperinstanceGroup =
-        genForDeleteHyperinstanceGroup();
-
-    private static HttpRequestDef<DeleteHyperinstanceGroupRequest, DeleteHyperinstanceGroupResponse> genForDeleteHyperinstanceGroup() {
-        // basic
-        HttpRequestDef.Builder<DeleteHyperinstanceGroupRequest, DeleteHyperinstanceGroupResponse> builder =
-            HttpRequestDef
-                .builder(HttpMethod.DELETE,
-                    DeleteHyperinstanceGroupRequest.class,
-                    DeleteHyperinstanceGroupResponse.class)
-                .withName("DeleteHyperinstanceGroup")
-                .withUri("/v1/{project_id}/dev-servers/hyperinstance/groups/{id}")
-                .withContentType("application/json");
-
-        // requests
-        builder.<String>withRequestField("id",
-            LocationType.Path,
-            FieldExistence.NON_NULL_NON_EMPTY,
-            TypeCasts.uncheckedConversion(String.class),
-            f -> f.withMarshaller(DeleteHyperinstanceGroupRequest::getId, DeleteHyperinstanceGroupRequest::setId));
-
-        // response
-        builder.<String>withResponseField("body",
-            LocationType.Body,
-            FieldExistence.NULL_IGNORE,
-            String.class,
-            f -> f.withMarshaller(DeleteHyperinstanceGroupResponse::getBody,
-                DeleteHyperinstanceGroupResponse::setBody));
-
         return builder.build();
     }
 
@@ -3436,29 +3302,6 @@ public class ModelArtsMeta {
         return builder.build();
     }
 
-    public static final HttpRequestDef<GetHyperinstanceGroupRequest, GetHyperinstanceGroupResponse> getHyperinstanceGroup =
-        genForGetHyperinstanceGroup();
-
-    private static HttpRequestDef<GetHyperinstanceGroupRequest, GetHyperinstanceGroupResponse> genForGetHyperinstanceGroup() {
-        // basic
-        HttpRequestDef.Builder<GetHyperinstanceGroupRequest, GetHyperinstanceGroupResponse> builder = HttpRequestDef
-            .builder(HttpMethod.GET, GetHyperinstanceGroupRequest.class, GetHyperinstanceGroupResponse.class)
-            .withName("GetHyperinstanceGroup")
-            .withUri("/v1/{project_id}/dev-servers/hyperinstance/groups/{id}")
-            .withContentType("application/json");
-
-        // requests
-        builder.<String>withRequestField("id",
-            LocationType.Path,
-            FieldExistence.NON_NULL_NON_EMPTY,
-            TypeCasts.uncheckedConversion(String.class),
-            f -> f.withMarshaller(GetHyperinstanceGroupRequest::getId, GetHyperinstanceGroupRequest::setId));
-
-        // response
-
-        return builder.build();
-    }
-
     public static final HttpRequestDef<GetHyperinstanceOperationRequest, GetHyperinstanceOperationResponse> getHyperinstanceOperation =
         genForGetHyperinstanceOperation();
 
@@ -4062,121 +3905,6 @@ public class ModelArtsMeta {
         return builder.build();
     }
 
-    public static final HttpRequestDef<ListHyperinstanceGroupRequest, ListHyperinstanceGroupResponse> listHyperinstanceGroup =
-        genForListHyperinstanceGroup();
-
-    private static HttpRequestDef<ListHyperinstanceGroupRequest, ListHyperinstanceGroupResponse> genForListHyperinstanceGroup() {
-        // basic
-        HttpRequestDef.Builder<ListHyperinstanceGroupRequest, ListHyperinstanceGroupResponse> builder = HttpRequestDef
-            .builder(HttpMethod.GET, ListHyperinstanceGroupRequest.class, ListHyperinstanceGroupResponse.class)
-            .withName("ListHyperinstanceGroup")
-            .withUri("/v1/{project_id}/dev-servers/hyperinstance/groups")
-            .withContentType("application/json");
-
-        // requests
-        builder.<Integer>withRequestField("limit",
-            LocationType.Query,
-            FieldExistence.NULL_IGNORE,
-            TypeCasts.uncheckedConversion(Integer.class),
-            f -> f.withMarshaller(ListHyperinstanceGroupRequest::getLimit, ListHyperinstanceGroupRequest::setLimit));
-        builder.<Integer>withRequestField("offset",
-            LocationType.Query,
-            FieldExistence.NULL_IGNORE,
-            TypeCasts.uncheckedConversion(Integer.class),
-            f -> f.withMarshaller(ListHyperinstanceGroupRequest::getOffset, ListHyperinstanceGroupRequest::setOffset));
-        builder.<String>withRequestField("sort_key",
-            LocationType.Query,
-            FieldExistence.NULL_IGNORE,
-            TypeCasts.uncheckedConversion(String.class),
-            f -> f.withMarshaller(ListHyperinstanceGroupRequest::getSortKey,
-                ListHyperinstanceGroupRequest::setSortKey));
-        builder.<String>withRequestField("sort_dir",
-            LocationType.Query,
-            FieldExistence.NULL_IGNORE,
-            TypeCasts.uncheckedConversion(String.class),
-            f -> f.withMarshaller(ListHyperinstanceGroupRequest::getSortDir,
-                ListHyperinstanceGroupRequest::setSortDir));
-
-        // response
-
-        return builder.build();
-    }
-
-    public static final HttpRequestDef<ListHyperinstanceGroupsCapacityRequest, ListHyperinstanceGroupsCapacityResponse> listHyperinstanceGroupsCapacity =
-        genForListHyperinstanceGroupsCapacity();
-
-    private static HttpRequestDef<ListHyperinstanceGroupsCapacityRequest, ListHyperinstanceGroupsCapacityResponse> genForListHyperinstanceGroupsCapacity() {
-        // basic
-        HttpRequestDef.Builder<ListHyperinstanceGroupsCapacityRequest, ListHyperinstanceGroupsCapacityResponse> builder =
-            HttpRequestDef
-                .builder(HttpMethod.POST,
-                    ListHyperinstanceGroupsCapacityRequest.class,
-                    ListHyperinstanceGroupsCapacityResponse.class)
-                .withName("ListHyperinstanceGroupsCapacity")
-                .withUri("/v1/{project_id}/dev-servers/hyperinstance/group-capacity-evaluations")
-                .withContentType("application/json;charset=UTF-8");
-
-        // requests
-        builder.<HyperinstanceGroupsCapacityRequest>withRequestField("body",
-            LocationType.Body,
-            FieldExistence.NON_NULL_NON_EMPTY,
-            TypeCasts.uncheckedConversion(HyperinstanceGroupsCapacityRequest.class),
-            f -> f.withMarshaller(ListHyperinstanceGroupsCapacityRequest::getBody,
-                ListHyperinstanceGroupsCapacityRequest::setBody));
-
-        // response
-
-        return builder.build();
-    }
-
-    public static final HttpRequestDef<ListHyperinstanceServersRequest, ListHyperinstanceServersResponse> listHyperinstanceServers =
-        genForListHyperinstanceServers();
-
-    private static HttpRequestDef<ListHyperinstanceServersRequest, ListHyperinstanceServersResponse> genForListHyperinstanceServers() {
-        // basic
-        HttpRequestDef.Builder<ListHyperinstanceServersRequest, ListHyperinstanceServersResponse> builder =
-            HttpRequestDef
-                .builder(HttpMethod.GET, ListHyperinstanceServersRequest.class, ListHyperinstanceServersResponse.class)
-                .withName("ListHyperinstanceServers")
-                .withUri("/v1/{project_id}/dev-servers/hyperinstance/{id}/servers")
-                .withContentType("application/json");
-
-        // requests
-        builder.<String>withRequestField("id",
-            LocationType.Path,
-            FieldExistence.NON_NULL_NON_EMPTY,
-            TypeCasts.uncheckedConversion(String.class),
-            f -> f.withMarshaller(ListHyperinstanceServersRequest::getId, ListHyperinstanceServersRequest::setId));
-        builder.<Integer>withRequestField("limit",
-            LocationType.Query,
-            FieldExistence.NULL_IGNORE,
-            TypeCasts.uncheckedConversion(Integer.class),
-            f -> f.withMarshaller(ListHyperinstanceServersRequest::getLimit,
-                ListHyperinstanceServersRequest::setLimit));
-        builder.<Integer>withRequestField("offset",
-            LocationType.Query,
-            FieldExistence.NULL_IGNORE,
-            TypeCasts.uncheckedConversion(Integer.class),
-            f -> f.withMarshaller(ListHyperinstanceServersRequest::getOffset,
-                ListHyperinstanceServersRequest::setOffset));
-        builder.<String>withRequestField("sort_key",
-            LocationType.Query,
-            FieldExistence.NULL_IGNORE,
-            TypeCasts.uncheckedConversion(String.class),
-            f -> f.withMarshaller(ListHyperinstanceServersRequest::getSortKey,
-                ListHyperinstanceServersRequest::setSortKey));
-        builder.<String>withRequestField("sort_dir",
-            LocationType.Query,
-            FieldExistence.NULL_IGNORE,
-            TypeCasts.uncheckedConversion(String.class),
-            f -> f.withMarshaller(ListHyperinstanceServersRequest::getSortDir,
-                ListHyperinstanceServersRequest::setSortDir));
-
-        // response
-
-        return builder.build();
-    }
-
     public static final HttpRequestDef<ListHyperinstancesRequest, ListHyperinstancesResponse> listHyperinstances =
         genForListHyperinstances();
 
@@ -4500,12 +4228,12 @@ public class ModelArtsMeta {
             TypeCasts.uncheckedConversion(String.class),
             f -> f.withMarshaller(ListInferDeploymentInstancesRequest::getOffset,
                 ListInferDeploymentInstancesRequest::setOffset));
-        builder.<String>withRequestField("instance_name",
+        builder.<String>withRequestField("pod_name",
             LocationType.Query,
             FieldExistence.NULL_IGNORE,
             TypeCasts.uncheckedConversion(String.class),
-            f -> f.withMarshaller(ListInferDeploymentInstancesRequest::getInstanceName,
-                ListInferDeploymentInstancesRequest::setInstanceName));
+            f -> f.withMarshaller(ListInferDeploymentInstancesRequest::getPodName,
+                ListInferDeploymentInstancesRequest::setPodName));
 
         // response
 
@@ -4646,12 +4374,6 @@ public class ModelArtsMeta {
             TypeCasts.uncheckedConversion(String.class),
             f -> f.withMarshaller(ListInferDeploymentPodsRequest::getPodNodeName,
                 ListInferDeploymentPodsRequest::setPodNodeName));
-        builder.<String>withRequestField("pod_role_name",
-            LocationType.Query,
-            FieldExistence.NULL_IGNORE,
-            TypeCasts.uncheckedConversion(String.class),
-            f -> f.withMarshaller(ListInferDeploymentPodsRequest::getPodRoleName,
-                ListInferDeploymentPodsRequest::setPodRoleName));
 
         // response
 
@@ -5557,10 +5279,10 @@ public class ModelArtsMeta {
             FieldExistence.NULL_IGNORE,
             TypeCasts.uncheckedConversion(List.class),
             f -> f.withMarshaller(ListScheduledEventsRequest::getType, ListScheduledEventsRequest::setType));
-        builder.<List<String>>withRequestField("id",
+        builder.<String>withRequestField("id",
             LocationType.Query,
             FieldExistence.NULL_IGNORE,
-            TypeCasts.uncheckedConversion(List.class),
+            TypeCasts.uncheckedConversion(String.class),
             f -> f.withMarshaller(ListScheduledEventsRequest::getId, ListScheduledEventsRequest::setId));
         builder.<String>withRequestField("nodeName",
             LocationType.Query,
@@ -5603,30 +5325,6 @@ public class ModelArtsMeta {
             String.class,
             f -> f.withMarshaller(ListScheduledEventsResponse::getXRequestId,
                 ListScheduledEventsResponse::setXRequestId));
-        return builder.build();
-    }
-
-    public static final HttpRequestDef<ListServiceStatusesRequest, ListServiceStatusesResponse> listServiceStatuses =
-        genForListServiceStatuses();
-
-    private static HttpRequestDef<ListServiceStatusesRequest, ListServiceStatusesResponse> genForListServiceStatuses() {
-        // basic
-        HttpRequestDef.Builder<ListServiceStatusesRequest, ListServiceStatusesResponse> builder =
-            HttpRequestDef.builder(HttpMethod.GET, ListServiceStatusesRequest.class, ListServiceStatusesResponse.class)
-                .withName("ListServiceStatuses")
-                .withUri("/v1/{project_id}/services/status")
-                .withContentType("application/json");
-
-        // requests
-        builder.<String>withRequestField("service_codes",
-            LocationType.Query,
-            FieldExistence.NON_NULL_NON_EMPTY,
-            TypeCasts.uncheckedConversion(String.class),
-            f -> f.withMarshaller(ListServiceStatusesRequest::getServiceCodes,
-                ListServiceStatusesRequest::setServiceCodes));
-
-        // response
-
         return builder.build();
     }
 
@@ -6144,39 +5842,6 @@ public class ModelArtsMeta {
         return builder.build();
     }
 
-    public static final HttpRequestDef<PatchNodeConfigRequest, PatchNodeConfigResponse> patchNodeConfig =
-        genForPatchNodeConfig();
-
-    private static HttpRequestDef<PatchNodeConfigRequest, PatchNodeConfigResponse> genForPatchNodeConfig() {
-        // basic
-        HttpRequestDef.Builder<PatchNodeConfigRequest, PatchNodeConfigResponse> builder =
-            HttpRequestDef.builder(HttpMethod.PATCH, PatchNodeConfigRequest.class, PatchNodeConfigResponse.class)
-                .withName("PatchNodeConfig")
-                .withUri("/v2/{project_id}/pools/{pool_name}/node-config")
-                .withContentType("application/json;charset=UTF-8");
-
-        // requests
-        builder.<String>withRequestField("pool_name",
-            LocationType.Path,
-            FieldExistence.NON_NULL_NON_EMPTY,
-            TypeCasts.uncheckedConversion(String.class),
-            f -> f.withMarshaller(PatchNodeConfigRequest::getPoolName, PatchNodeConfigRequest::setPoolName));
-        builder.<NodeconfigUpdate>withRequestField("body",
-            LocationType.Body,
-            FieldExistence.NON_NULL_NON_EMPTY,
-            TypeCasts.uncheckedConversion(NodeconfigUpdate.class),
-            f -> f.withMarshaller(PatchNodeConfigRequest::getBody, PatchNodeConfigRequest::setBody));
-
-        // response
-
-        builder.<String>withResponseField("X-request-id",
-            LocationType.Header,
-            FieldExistence.NULL_IGNORE,
-            String.class,
-            f -> f.withMarshaller(PatchNodeConfigResponse::getXRequestId, PatchNodeConfigResponse::setXRequestId));
-        return builder.build();
-    }
-
     public static final HttpRequestDef<PatchNodePoolRequest, PatchNodePoolResponse> patchNodePool =
         genForPatchNodePool();
 
@@ -6459,24 +6124,6 @@ public class ModelArtsMeta {
             TypeCasts.uncheckedConversion(String.class),
             f -> f.withMarshaller(ShowAlgorithmByUuidRequest::getAlgorithmId,
                 ShowAlgorithmByUuidRequest::setAlgorithmId));
-
-        // response
-
-        return builder.build();
-    }
-
-    public static final HttpRequestDef<ShowAuthGrantRequest, ShowAuthGrantResponse> showAuthGrant =
-        genForShowAuthGrant();
-
-    private static HttpRequestDef<ShowAuthGrantRequest, ShowAuthGrantResponse> genForShowAuthGrant() {
-        // basic
-        HttpRequestDef.Builder<ShowAuthGrantRequest, ShowAuthGrantResponse> builder =
-            HttpRequestDef.builder(HttpMethod.GET, ShowAuthGrantRequest.class, ShowAuthGrantResponse.class)
-                .withName("ShowAuthGrant")
-                .withUri("/v2/{project_id}/auth/grant")
-                .withContentType("application/json");
-
-        // requests
 
         // response
 
@@ -8177,40 +7824,6 @@ public class ModelArtsMeta {
         return builder.build();
     }
 
-    public static final HttpRequestDef<UnbindDevServerPublicIPRequest, UnbindDevServerPublicIPResponse> unbindDevServerPublicIP =
-        genForUnbindDevServerPublicIP();
-
-    private static HttpRequestDef<UnbindDevServerPublicIPRequest, UnbindDevServerPublicIPResponse> genForUnbindDevServerPublicIP() {
-        // basic
-        HttpRequestDef.Builder<UnbindDevServerPublicIPRequest, UnbindDevServerPublicIPResponse> builder = HttpRequestDef
-            .builder(HttpMethod.DELETE, UnbindDevServerPublicIPRequest.class, UnbindDevServerPublicIPResponse.class)
-            .withName("UnbindDevServerPublicIP")
-            .withUri("/v1/{project_id}/dev-servers/{id}/publicips/{publicip_id}")
-            .withContentType("application/json");
-
-        // requests
-        builder.<String>withRequestField("id",
-            LocationType.Path,
-            FieldExistence.NON_NULL_NON_EMPTY,
-            TypeCasts.uncheckedConversion(String.class),
-            f -> f.withMarshaller(UnbindDevServerPublicIPRequest::getId, UnbindDevServerPublicIPRequest::setId));
-        builder.<String>withRequestField("publicip_id",
-            LocationType.Path,
-            FieldExistence.NON_NULL_NON_EMPTY,
-            TypeCasts.uncheckedConversion(String.class),
-            f -> f.withMarshaller(UnbindDevServerPublicIPRequest::getPublicipId,
-                UnbindDevServerPublicIPRequest::setPublicipId));
-
-        // response
-        builder.<String>withResponseField("body",
-            LocationType.Body,
-            FieldExistence.NULL_IGNORE,
-            String.class,
-            f -> f.withMarshaller(UnbindDevServerPublicIPResponse::getBody, UnbindDevServerPublicIPResponse::setBody));
-
-        return builder.build();
-    }
-
     public static final HttpRequestDef<UnbindInferApiKeyRequest, UnbindInferApiKeyResponse> unbindInferApiKey =
         genForUnbindInferApiKey();
 
@@ -8566,33 +8179,6 @@ public class ModelArtsMeta {
 
         // response
 
-        return builder.build();
-    }
-
-    public static final HttpRequestDef<VerifyAgencyRequest, VerifyAgencyResponse> verifyAgency = genForVerifyAgency();
-
-    private static HttpRequestDef<VerifyAgencyRequest, VerifyAgencyResponse> genForVerifyAgency() {
-        // basic
-        HttpRequestDef.Builder<VerifyAgencyRequest, VerifyAgencyResponse> builder =
-            HttpRequestDef.builder(HttpMethod.POST, VerifyAgencyRequest.class, VerifyAgencyResponse.class)
-                .withName("VerifyAgency")
-                .withUri("/v2/{project_id}/atelier/agency/verify")
-                .withContentType("application/json;charset=UTF-8");
-
-        // requests
-        builder.<AgencyRequest>withRequestField("body",
-            LocationType.Body,
-            FieldExistence.NON_NULL_NON_EMPTY,
-            TypeCasts.uncheckedConversion(AgencyRequest.class),
-            f -> f.withMarshaller(VerifyAgencyRequest::getBody, VerifyAgencyRequest::setBody));
-
-        // response
-
-        builder.<String>withResponseField("X-request-id",
-            LocationType.Header,
-            FieldExistence.NULL_IGNORE,
-            String.class,
-            f -> f.withMarshaller(VerifyAgencyResponse::getXRequestId, VerifyAgencyResponse::setXRequestId));
         return builder.build();
     }
 

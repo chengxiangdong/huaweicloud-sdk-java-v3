@@ -22,7 +22,7 @@ public class ShowWaitingLocksSnapshotResponse extends SdkResponse {
     @JsonInclude(JsonInclude.Include.NON_NULL)
     @JsonProperty(value = "lock_waits_infos")
 
-    private List<InnodbLockWaitsInfo> lockWaitsInfos = null;
+    private List<Object> lockWaitsInfos = null;
 
     @JsonInclude(JsonInclude.Include.NON_NULL)
     @JsonProperty(value = "wait_lock_count")
@@ -77,12 +77,12 @@ public class ShowWaitingLocksSnapshotResponse extends SdkResponse {
         this.trx = trx;
     }
 
-    public ShowWaitingLocksSnapshotResponse withLockWaitsInfos(List<InnodbLockWaitsInfo> lockWaitsInfos) {
+    public ShowWaitingLocksSnapshotResponse withLockWaitsInfos(List<Object> lockWaitsInfos) {
         this.lockWaitsInfos = lockWaitsInfos;
         return this;
     }
 
-    public ShowWaitingLocksSnapshotResponse addLockWaitsInfosItem(InnodbLockWaitsInfo lockWaitsInfosItem) {
+    public ShowWaitingLocksSnapshotResponse addLockWaitsInfosItem(Object lockWaitsInfosItem) {
         if (this.lockWaitsInfos == null) {
             this.lockWaitsInfos = new ArrayList<>();
         }
@@ -90,8 +90,7 @@ public class ShowWaitingLocksSnapshotResponse extends SdkResponse {
         return this;
     }
 
-    public ShowWaitingLocksSnapshotResponse withLockWaitsInfos(
-        Consumer<List<InnodbLockWaitsInfo>> lockWaitsInfosSetter) {
+    public ShowWaitingLocksSnapshotResponse withLockWaitsInfos(Consumer<List<Object>> lockWaitsInfosSetter) {
         if (this.lockWaitsInfos == null) {
             this.lockWaitsInfos = new ArrayList<>();
         }
@@ -103,11 +102,11 @@ public class ShowWaitingLocksSnapshotResponse extends SdkResponse {
      * InnoDB锁等待信息
      * @return lockWaitsInfos
      */
-    public List<InnodbLockWaitsInfo> getLockWaitsInfos() {
+    public List<Object> getLockWaitsInfos() {
         return lockWaitsInfos;
     }
 
-    public void setLockWaitsInfos(List<InnodbLockWaitsInfo> lockWaitsInfos) {
+    public void setLockWaitsInfos(List<Object> lockWaitsInfos) {
         this.lockWaitsInfos = lockWaitsInfos;
     }
 

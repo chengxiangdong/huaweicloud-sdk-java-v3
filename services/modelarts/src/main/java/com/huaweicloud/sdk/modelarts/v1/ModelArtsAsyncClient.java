@@ -17,8 +17,6 @@ import com.huaweicloud.sdk.modelarts.v1.model.BatchBindPoolNodesRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.BatchBindPoolNodesResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.BatchCreatePoolTagsRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.BatchCreatePoolTagsResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.BatchCreateServiceOpensRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.BatchCreateServiceOpensResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.BatchDeleteInferIntranetConnectionsRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.BatchDeleteInferIntranetConnectionsResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.BatchDeleteInferServicesRequest;
@@ -75,8 +73,6 @@ import com.huaweicloud.sdk.modelarts.v1.model.CreateAlgorithmRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.CreateAlgorithmResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.CreateAlgorithmVersionToGalleryRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.CreateAlgorithmVersionToGalleryResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.CreateAuthGrantRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.CreateAuthGrantResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.CreateAuthorizationRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.CreateAuthorizationResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.CreateDevServerJobRequest;
@@ -85,8 +81,6 @@ import com.huaweicloud.sdk.modelarts.v1.model.CreateDevServerRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.CreateDevServerResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.CreateHyperClusterRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.CreateHyperClusterResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.CreateHyperinstanceGroupRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.CreateHyperinstanceGroupResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.CreateHyperinstanceTagsRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.CreateHyperinstanceTagsResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.CreateImageRequest;
@@ -161,8 +155,6 @@ import com.huaweicloud.sdk.modelarts.v1.model.DeleteDevServerRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.DeleteDevServerResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.DeleteHyperClusterRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.DeleteHyperClusterResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.DeleteHyperinstanceGroupRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.DeleteHyperinstanceGroupResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.DeleteHyperinstanceRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.DeleteHyperinstanceResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.DeleteHyperinstanceTagsRequest;
@@ -231,8 +223,6 @@ import com.huaweicloud.sdk.modelarts.v1.model.GetDevServerOperationRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.GetDevServerOperationResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.GetHyperClusterRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.GetHyperClusterResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.GetHyperinstanceGroupRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.GetHyperinstanceGroupResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.GetHyperinstanceOperationRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.GetHyperinstanceOperationResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.GetHyperinstanceRequest;
@@ -281,12 +271,6 @@ import com.huaweicloud.sdk.modelarts.v1.model.ListHyperClusterRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ListHyperClusterResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.ListHyperinstanceClustersCapacityRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ListHyperinstanceClustersCapacityResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.ListHyperinstanceGroupRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.ListHyperinstanceGroupResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.ListHyperinstanceGroupsCapacityRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.ListHyperinstanceGroupsCapacityResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.ListHyperinstanceServersRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.ListHyperinstanceServersResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.ListHyperinstancesRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ListHyperinstancesResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.ListImageGroupRequest;
@@ -345,8 +329,6 @@ import com.huaweicloud.sdk.modelarts.v1.model.ListResourceFlavorsRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ListResourceFlavorsResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.ListScheduledEventsRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ListScheduledEventsResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.ListServiceStatusesRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.ListServiceStatusesResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.ListTrainingExperimentsRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ListTrainingExperimentsResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.ListTrainingJobEventsRequest;
@@ -381,8 +363,6 @@ import com.huaweicloud.sdk.modelarts.v1.model.NotifyTrainingJobInformationReques
 import com.huaweicloud.sdk.modelarts.v1.model.NotifyTrainingJobInformationResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.PatchNetworkRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.PatchNetworkResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.PatchNodeConfigRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.PatchNodeConfigResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.PatchNodePoolRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.PatchNodePoolResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.PatchPoolRequest;
@@ -405,8 +385,6 @@ import com.huaweicloud.sdk.modelarts.v1.model.ScaleUpHyperinstanceRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ScaleUpHyperinstanceResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.ShowAlgorithmByUuidRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ShowAlgorithmByUuidResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.ShowAuthGrantRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.ShowAuthGrantResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.ShowAuthmodeDetailRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ShowAuthmodeDetailResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.ShowAutoSearchParamAnalysisResultPathRequest;
@@ -567,8 +545,6 @@ import com.huaweicloud.sdk.modelarts.v1.model.SyncDevServersRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.SyncDevServersResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.SyncImageRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.SyncImageResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.UnbindDevServerPublicIPRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.UnbindDevServerPublicIPResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.UnbindInferApiKeyRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.UnbindInferApiKeyResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.UpdateAuthModeRequest;
@@ -607,8 +583,6 @@ import com.huaweicloud.sdk.modelarts.v1.model.ValidateAuthorizationRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ValidateAuthorizationResponse;
 import com.huaweicloud.sdk.modelarts.v1.model.ValidateTrainingJobNameRequest;
 import com.huaweicloud.sdk.modelarts.v1.model.ValidateTrainingJobNameResponse;
-import com.huaweicloud.sdk.modelarts.v1.model.VerifyAgencyRequest;
-import com.huaweicloud.sdk.modelarts.v1.model.VerifyAgencyResponse;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -840,36 +814,6 @@ public class ModelArtsAsyncClient {
     public AsyncInvoker<BatchCreatePoolTagsRequest, BatchCreatePoolTagsResponse> batchCreatePoolTagsAsyncInvoker(
         BatchCreatePoolTagsRequest request) {
         return new AsyncInvoker<>(request, ModelArtsMeta.batchCreatePoolTags, hcClient);
-    }
-
-    /**
-     * 一键开通依赖服务
-     *
-     * 一键开通依赖服务接口用于一键开通AOM、CCE、CES、SWR-EE等依赖服务。该接口适用于以下场景：当用户首次使用ModelArts服务或需要批量开通相关依赖服务时，可通过此接口一键完成多个依赖服务的开通操作。使用该接口的前提条件是用户已登录系统、具有相应操作权限且账号余额充足。执行一键开通后，系统将自动为用户开通指定的依赖服务，服务开通后即可正常使用。若用户无权限操作、账号余额不足或服务开通失败，接口将返回相应的错误信息。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request BatchCreateServiceOpensRequest 请求对象
-     * @return CompletableFuture<BatchCreateServiceOpensResponse>
-     */
-    public CompletableFuture<BatchCreateServiceOpensResponse> batchCreateServiceOpensAsync(
-        BatchCreateServiceOpensRequest request) {
-        return hcClient.asyncInvokeHttp(request, ModelArtsMeta.batchCreateServiceOpens);
-    }
-
-    /**
-     * 一键开通依赖服务
-     *
-     * 一键开通依赖服务接口用于一键开通AOM、CCE、CES、SWR-EE等依赖服务。该接口适用于以下场景：当用户首次使用ModelArts服务或需要批量开通相关依赖服务时，可通过此接口一键完成多个依赖服务的开通操作。使用该接口的前提条件是用户已登录系统、具有相应操作权限且账号余额充足。执行一键开通后，系统将自动为用户开通指定的依赖服务，服务开通后即可正常使用。若用户无权限操作、账号余额不足或服务开通失败，接口将返回相应的错误信息。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request BatchCreateServiceOpensRequest 请求对象
-     * @return AsyncInvoker<BatchCreateServiceOpensRequest, BatchCreateServiceOpensResponse>
-     */
-    public AsyncInvoker<BatchCreateServiceOpensRequest, BatchCreateServiceOpensResponse> batchCreateServiceOpensAsyncInvoker(
-        BatchCreateServiceOpensRequest request) {
-        return new AsyncInvoker<>(request, ModelArtsMeta.batchCreateServiceOpens, hcClient);
     }
 
     /**
@@ -1530,8 +1474,7 @@ public class ModelArtsAsyncClient {
     /**
      * 更新训练作业描述
      *
-     * 更新训练作业接口用于修改已存在的训练作业的描述、事件通知、作业优先级、允许被抢占等信息。
-     * 该接口适用于以下场景：当用户需要更新训练作业的描述、事件通知、作业优先级、允许被抢占等信息时，可以通过此接口进行修改。使用该接口的前提条件是训练作业已存在且用户具有相应的权限。更新操作完成后，训练作业的描述、事件通知、作业优先级、允许被抢占等信息将被更新。若训练作业不存在或用户无权限操作，接口将返回相应的错误信息。
+     * 更新训练作业描述。
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -1546,8 +1489,7 @@ public class ModelArtsAsyncClient {
     /**
      * 更新训练作业描述
      *
-     * 更新训练作业接口用于修改已存在的训练作业的描述、事件通知、作业优先级、允许被抢占等信息。
-     * 该接口适用于以下场景：当用户需要更新训练作业的描述、事件通知、作业优先级、允许被抢占等信息时，可以通过此接口进行修改。使用该接口的前提条件是训练作业已存在且用户具有相应的权限。更新操作完成后，训练作业的描述、事件通知、作业优先级、允许被抢占等信息将被更新。若训练作业不存在或用户无权限操作，接口将返回相应的错误信息。
+     * 更新训练作业描述。
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -1715,35 +1657,6 @@ public class ModelArtsAsyncClient {
     }
 
     /**
-     * 一键授权或重置授权
-     *
-     * 一键授权或重置授权接口用于一键创建ModelArts委托授权或重置已有委托。该接口适用于以下场景：当用户首次使用ModelArts服务需要开通委托授权时，或当现有委托授权出现异常、过期需要重新配置时，可通过此接口一键完成授权操作。使用该接口的前提条件是用户已登录系统且具有相应的操作权限。执行一键授权后，系统将自动创建委托授权关系；执行重置操作后，原有委托将被替换为新的授权。若用户无权限操作或服务异常，接口将返回相应的错误信息。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request CreateAuthGrantRequest 请求对象
-     * @return CompletableFuture<CreateAuthGrantResponse>
-     */
-    public CompletableFuture<CreateAuthGrantResponse> createAuthGrantAsync(CreateAuthGrantRequest request) {
-        return hcClient.asyncInvokeHttp(request, ModelArtsMeta.createAuthGrant);
-    }
-
-    /**
-     * 一键授权或重置授权
-     *
-     * 一键授权或重置授权接口用于一键创建ModelArts委托授权或重置已有委托。该接口适用于以下场景：当用户首次使用ModelArts服务需要开通委托授权时，或当现有委托授权出现异常、过期需要重新配置时，可通过此接口一键完成授权操作。使用该接口的前提条件是用户已登录系统且具有相应的操作权限。执行一键授权后，系统将自动创建委托授权关系；执行重置操作后，原有委托将被替换为新的授权。若用户无权限操作或服务异常，接口将返回相应的错误信息。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request CreateAuthGrantRequest 请求对象
-     * @return AsyncInvoker<CreateAuthGrantRequest, CreateAuthGrantResponse>
-     */
-    public AsyncInvoker<CreateAuthGrantRequest, CreateAuthGrantResponse> createAuthGrantAsyncInvoker(
-        CreateAuthGrantRequest request) {
-        return new AsyncInvoker<>(request, ModelArtsMeta.createAuthGrant, hcClient);
-    }
-
-    /**
      * 配置授权
      *
      * 配置授权接口用于配置ModelArts的授权。该接口适用于以下场景：当需要为IAM子用户设置访问ModelArts的权限时，管理员可通过此接口配置授权。使用该接口的前提条件是管理员具备IAM系统的Security Administrator权限，并且需要为子用户设置访问密钥。配置完成后，子用户将被授予访问ModelArts资源的权限，从而能够正常使用训练管理、开发环境、数据管理、在线服务等功能。若管理员无权限操作或子用户不存在，接口将返回相应的错误信息。
@@ -1857,36 +1770,6 @@ public class ModelArtsAsyncClient {
     public AsyncInvoker<CreateHyperClusterRequest, CreateHyperClusterResponse> createHyperClusterAsyncInvoker(
         CreateHyperClusterRequest request) {
         return new AsyncInvoker<>(request, ModelArtsMeta.createHyperCluster, hcClient);
-    }
-
-    /**
-     * 创建hyperinstance-group
-     *
-     * 创建Hyper Group接口用于在系统中创建一个新的Hyper Group。该接口适用于以下场景：当用户需要使用超平面网络时，可以通过此接口创建Hyper Group。使用该接口的前提条件是用户已登录并具有创建Hyper Group的权限，且系统中已配置了必要的资源。创建操作完成后，将生成一个新的超平面网络，并返回超平面网络的详细信息，包括ID、名称、参数面网络ID。若用户无权限操作、系统中缺少必要的资源或配置参数无效，接口将返回相应的错误信息。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request CreateHyperinstanceGroupRequest 请求对象
-     * @return CompletableFuture<CreateHyperinstanceGroupResponse>
-     */
-    public CompletableFuture<CreateHyperinstanceGroupResponse> createHyperinstanceGroupAsync(
-        CreateHyperinstanceGroupRequest request) {
-        return hcClient.asyncInvokeHttp(request, ModelArtsMeta.createHyperinstanceGroup);
-    }
-
-    /**
-     * 创建hyperinstance-group
-     *
-     * 创建Hyper Group接口用于在系统中创建一个新的Hyper Group。该接口适用于以下场景：当用户需要使用超平面网络时，可以通过此接口创建Hyper Group。使用该接口的前提条件是用户已登录并具有创建Hyper Group的权限，且系统中已配置了必要的资源。创建操作完成后，将生成一个新的超平面网络，并返回超平面网络的详细信息，包括ID、名称、参数面网络ID。若用户无权限操作、系统中缺少必要的资源或配置参数无效，接口将返回相应的错误信息。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request CreateHyperinstanceGroupRequest 请求对象
-     * @return AsyncInvoker<CreateHyperinstanceGroupRequest, CreateHyperinstanceGroupResponse>
-     */
-    public AsyncInvoker<CreateHyperinstanceGroupRequest, CreateHyperinstanceGroupResponse> createHyperinstanceGroupAsyncInvoker(
-        CreateHyperinstanceGroupRequest request) {
-        return new AsyncInvoker<>(request, ModelArtsMeta.createHyperinstanceGroup, hcClient);
     }
 
     /**
@@ -2639,36 +2522,6 @@ public class ModelArtsAsyncClient {
     public AsyncInvoker<DeleteHyperinstanceRequest, DeleteHyperinstanceResponse> deleteHyperinstanceAsyncInvoker(
         DeleteHyperinstanceRequest request) {
         return new AsyncInvoker<>(request, ModelArtsMeta.deleteHyperinstance, hcClient);
-    }
-
-    /**
-     * 删除hyperinstance-group
-     *
-     * 删除hyperinstance-group
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request DeleteHyperinstanceGroupRequest 请求对象
-     * @return CompletableFuture<DeleteHyperinstanceGroupResponse>
-     */
-    public CompletableFuture<DeleteHyperinstanceGroupResponse> deleteHyperinstanceGroupAsync(
-        DeleteHyperinstanceGroupRequest request) {
-        return hcClient.asyncInvokeHttp(request, ModelArtsMeta.deleteHyperinstanceGroup);
-    }
-
-    /**
-     * 删除hyperinstance-group
-     *
-     * 删除hyperinstance-group
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request DeleteHyperinstanceGroupRequest 请求对象
-     * @return AsyncInvoker<DeleteHyperinstanceGroupRequest, DeleteHyperinstanceGroupResponse>
-     */
-    public AsyncInvoker<DeleteHyperinstanceGroupRequest, DeleteHyperinstanceGroupResponse> deleteHyperinstanceGroupAsyncInvoker(
-        DeleteHyperinstanceGroupRequest request) {
-        return new AsyncInvoker<>(request, ModelArtsMeta.deleteHyperinstanceGroup, hcClient);
     }
 
     /**
@@ -3477,36 +3330,6 @@ public class ModelArtsAsyncClient {
     }
 
     /**
-     * 查询hyperinstance-group详情
-     *
-     * 查询HyperGroup详情接口用于在系统中查询Hyper Group详情。该接口适用于以下场景：当用户需要查询Hyper Group详情，可以通过此接口完成。使用该接口的前提条件是用户已登录并具有查询Hyper Group的权限，且系统中已配置了必要的资源。查询会返回超平面网络的详细信息，包括ID、名称、参数面网络ID等。若用户无权限操作、系统中缺少必要的资源或配置参数无效，接口将返回相应的错误信息。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request GetHyperinstanceGroupRequest 请求对象
-     * @return CompletableFuture<GetHyperinstanceGroupResponse>
-     */
-    public CompletableFuture<GetHyperinstanceGroupResponse> getHyperinstanceGroupAsync(
-        GetHyperinstanceGroupRequest request) {
-        return hcClient.asyncInvokeHttp(request, ModelArtsMeta.getHyperinstanceGroup);
-    }
-
-    /**
-     * 查询hyperinstance-group详情
-     *
-     * 查询HyperGroup详情接口用于在系统中查询Hyper Group详情。该接口适用于以下场景：当用户需要查询Hyper Group详情，可以通过此接口完成。使用该接口的前提条件是用户已登录并具有查询Hyper Group的权限，且系统中已配置了必要的资源。查询会返回超平面网络的详细信息，包括ID、名称、参数面网络ID等。若用户无权限操作、系统中缺少必要的资源或配置参数无效，接口将返回相应的错误信息。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request GetHyperinstanceGroupRequest 请求对象
-     * @return AsyncInvoker<GetHyperinstanceGroupRequest, GetHyperinstanceGroupResponse>
-     */
-    public AsyncInvoker<GetHyperinstanceGroupRequest, GetHyperinstanceGroupResponse> getHyperinstanceGroupAsyncInvoker(
-        GetHyperinstanceGroupRequest request) {
-        return new AsyncInvoker<>(request, ModelArtsMeta.getHyperinstanceGroup, hcClient);
-    }
-
-    /**
      * 查询超节点Operation详情
      *
      * 查询Operation详情接口用于获取指定Operation的详细信息。该接口适用于以下场景：当用户需要了解某个Operation的具体执行情况和状态，以便进行故障排查或操作审计时，可以通过此接口获取相关信息。使用该接口的前提条件是用户已登录并具有查询Operation详情的权限，且指定的Operation已存在。查询操作完成后，接口将返回指定Operation的详细信息，包括Operation ID、操作类型、执行状态、开始时间、结束时间、操作结果等。若用户无权限操作、指定的Operation不存在或Operation ID无效，接口将返回相应的错误信息。
@@ -4036,96 +3859,6 @@ public class ModelArtsAsyncClient {
     public AsyncInvoker<ListHyperinstanceClustersCapacityRequest, ListHyperinstanceClustersCapacityResponse> listHyperinstanceClustersCapacityAsyncInvoker(
         ListHyperinstanceClustersCapacityRequest request) {
         return new AsyncInvoker<>(request, ModelArtsMeta.listHyperinstanceClustersCapacity, hcClient);
-    }
-
-    /**
-     * 查询hyperinstance-group详情列表
-     *
-     * 查询hyperinstance-group详情列表
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request ListHyperinstanceGroupRequest 请求对象
-     * @return CompletableFuture<ListHyperinstanceGroupResponse>
-     */
-    public CompletableFuture<ListHyperinstanceGroupResponse> listHyperinstanceGroupAsync(
-        ListHyperinstanceGroupRequest request) {
-        return hcClient.asyncInvokeHttp(request, ModelArtsMeta.listHyperinstanceGroup);
-    }
-
-    /**
-     * 查询hyperinstance-group详情列表
-     *
-     * 查询hyperinstance-group详情列表
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request ListHyperinstanceGroupRequest 请求对象
-     * @return AsyncInvoker<ListHyperinstanceGroupRequest, ListHyperinstanceGroupResponse>
-     */
-    public AsyncInvoker<ListHyperinstanceGroupRequest, ListHyperinstanceGroupResponse> listHyperinstanceGroupAsyncInvoker(
-        ListHyperinstanceGroupRequest request) {
-        return new AsyncInvoker<>(request, ModelArtsMeta.listHyperinstanceGroup, hcClient);
-    }
-
-    /**
-     * 查询超节点hyperinstance-groups容量测算结果
-     *
-     * 查询超节点hyperinstance-groups容量测算结果
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request ListHyperinstanceGroupsCapacityRequest 请求对象
-     * @return CompletableFuture<ListHyperinstanceGroupsCapacityResponse>
-     */
-    public CompletableFuture<ListHyperinstanceGroupsCapacityResponse> listHyperinstanceGroupsCapacityAsync(
-        ListHyperinstanceGroupsCapacityRequest request) {
-        return hcClient.asyncInvokeHttp(request, ModelArtsMeta.listHyperinstanceGroupsCapacity);
-    }
-
-    /**
-     * 查询超节点hyperinstance-groups容量测算结果
-     *
-     * 查询超节点hyperinstance-groups容量测算结果
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request ListHyperinstanceGroupsCapacityRequest 请求对象
-     * @return AsyncInvoker<ListHyperinstanceGroupsCapacityRequest, ListHyperinstanceGroupsCapacityResponse>
-     */
-    public AsyncInvoker<ListHyperinstanceGroupsCapacityRequest, ListHyperinstanceGroupsCapacityResponse> listHyperinstanceGroupsCapacityAsyncInvoker(
-        ListHyperinstanceGroupsCapacityRequest request) {
-        return new AsyncInvoker<>(request, ModelArtsMeta.listHyperinstanceGroupsCapacity, hcClient);
-    }
-
-    /**
-     * 查询超节点的所有子节点
-     *
-     * 查询指定超节点下的所有节点实例列表接口用于获取用户名下指定超节点所有Lite Server实例的详细信息。该接口适用于以下场景：用户需要查看其指定超节点下的所有Lite Server实例的状态、配置等信息，以便进行资源管理。使用该接口的前提条件是用户已登录且具有查询指定超节点下的所有节点实例列表接口的权限。调用此接口后，系统将返回指定超节点下所有Lite Server实例的列表，包括实例ID、名称、状态、创建时间等信息。若用户无权限或未登录，接口将返回相应的错误信息。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request ListHyperinstanceServersRequest 请求对象
-     * @return CompletableFuture<ListHyperinstanceServersResponse>
-     */
-    public CompletableFuture<ListHyperinstanceServersResponse> listHyperinstanceServersAsync(
-        ListHyperinstanceServersRequest request) {
-        return hcClient.asyncInvokeHttp(request, ModelArtsMeta.listHyperinstanceServers);
-    }
-
-    /**
-     * 查询超节点的所有子节点
-     *
-     * 查询指定超节点下的所有节点实例列表接口用于获取用户名下指定超节点所有Lite Server实例的详细信息。该接口适用于以下场景：用户需要查看其指定超节点下的所有Lite Server实例的状态、配置等信息，以便进行资源管理。使用该接口的前提条件是用户已登录且具有查询指定超节点下的所有节点实例列表接口的权限。调用此接口后，系统将返回指定超节点下所有Lite Server实例的列表，包括实例ID、名称、状态、创建时间等信息。若用户无权限或未登录，接口将返回相应的错误信息。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request ListHyperinstanceServersRequest 请求对象
-     * @return AsyncInvoker<ListHyperinstanceServersRequest, ListHyperinstanceServersResponse>
-     */
-    public AsyncInvoker<ListHyperinstanceServersRequest, ListHyperinstanceServersResponse> listHyperinstanceServersAsyncInvoker(
-        ListHyperinstanceServersRequest request) {
-        return new AsyncInvoker<>(request, ModelArtsMeta.listHyperinstanceServers, hcClient);
     }
 
     /**
@@ -4920,35 +4653,6 @@ public class ModelArtsAsyncClient {
     }
 
     /**
-     * 查询依赖服务开通状态
-     *
-     * 查询依赖服务开通状态接口用于查询AOM、CCE、CES、SWR-EE等依赖服务的开通状态。该接口适用于以下场景：当用户需要确认ModelArts相关依赖服务是否已开通时，可通过此接口批量查询各依赖服务的当前状态。使用该接口的前提条件是用户已登录系统且具有相应的查询权限。查询结果将返回各依赖服务的开通状态（已开通或未开通），若用户无权限查询或服务异常，接口将返回相应的错误信息。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request ListServiceStatusesRequest 请求对象
-     * @return CompletableFuture<ListServiceStatusesResponse>
-     */
-    public CompletableFuture<ListServiceStatusesResponse> listServiceStatusesAsync(ListServiceStatusesRequest request) {
-        return hcClient.asyncInvokeHttp(request, ModelArtsMeta.listServiceStatuses);
-    }
-
-    /**
-     * 查询依赖服务开通状态
-     *
-     * 查询依赖服务开通状态接口用于查询AOM、CCE、CES、SWR-EE等依赖服务的开通状态。该接口适用于以下场景：当用户需要确认ModelArts相关依赖服务是否已开通时，可通过此接口批量查询各依赖服务的当前状态。使用该接口的前提条件是用户已登录系统且具有相应的查询权限。查询结果将返回各依赖服务的开通状态（已开通或未开通），若用户无权限查询或服务异常，接口将返回相应的错误信息。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request ListServiceStatusesRequest 请求对象
-     * @return AsyncInvoker<ListServiceStatusesRequest, ListServiceStatusesResponse>
-     */
-    public AsyncInvoker<ListServiceStatusesRequest, ListServiceStatusesResponse> listServiceStatusesAsyncInvoker(
-        ListServiceStatusesRequest request) {
-        return new AsyncInvoker<>(request, ModelArtsMeta.listServiceStatuses, hcClient);
-    }
-
-    /**
      * 查询训练实验列表
      *
      * 查询训练实验列表接口用于获取ModelArts平台上用户已创建的训练实验的列表。
@@ -5372,35 +5076,6 @@ public class ModelArtsAsyncClient {
     }
 
     /**
-     * 更新资源池节点自定义配置
-     *
-     * 更新资源池节点自定义配置接口用于修改资源池节点的个性化设置。该接口适用于以下场景：当资源池节点需要调整资源分配策略、更新性能参数、创建/删除镜像预热任务或变更其他自定义配置时，用户可通过此接口更新指定资源池节点的自定义配置信息。使用该接口的前提条件是资源池节点已存在且用户具有管理员权限。更新操作完成后，资源池节点的自定义配置将被更新并生效，相关变更将被记录以便后续查询。若资源池节点不存在、用户无权限操作或配置参数格式不正确，接口将返回相应的错误信息。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request PatchNodeConfigRequest 请求对象
-     * @return CompletableFuture<PatchNodeConfigResponse>
-     */
-    public CompletableFuture<PatchNodeConfigResponse> patchNodeConfigAsync(PatchNodeConfigRequest request) {
-        return hcClient.asyncInvokeHttp(request, ModelArtsMeta.patchNodeConfig);
-    }
-
-    /**
-     * 更新资源池节点自定义配置
-     *
-     * 更新资源池节点自定义配置接口用于修改资源池节点的个性化设置。该接口适用于以下场景：当资源池节点需要调整资源分配策略、更新性能参数、创建/删除镜像预热任务或变更其他自定义配置时，用户可通过此接口更新指定资源池节点的自定义配置信息。使用该接口的前提条件是资源池节点已存在且用户具有管理员权限。更新操作完成后，资源池节点的自定义配置将被更新并生效，相关变更将被记录以便后续查询。若资源池节点不存在、用户无权限操作或配置参数格式不正确，接口将返回相应的错误信息。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request PatchNodeConfigRequest 请求对象
-     * @return AsyncInvoker<PatchNodeConfigRequest, PatchNodeConfigResponse>
-     */
-    public AsyncInvoker<PatchNodeConfigRequest, PatchNodeConfigResponse> patchNodeConfigAsyncInvoker(
-        PatchNodeConfigRequest request) {
-        return new AsyncInvoker<>(request, ModelArtsMeta.patchNodeConfig, hcClient);
-    }
-
-    /**
      * 更新节点池
      *
      * 更新节点池接口用于修改指定节点池的配置信息。该接口适用于以下场景：当需要扩展节点池容量、调整节点规格、优化资源分配或修复节点池配置时，用户可通过此接口更新节点池的相关信息。使用该接口的前提条件是节点池已存在且用户具有管理员权限。更新操作完成后，节点池的配置将被更新，包括节点数量、规格、网络配置等参数。若节点池不存在、用户无权限操作或配置参数错误，接口将返回相应的错误信息。
@@ -5691,35 +5366,6 @@ public class ModelArtsAsyncClient {
     public AsyncInvoker<ShowAlgorithmByUuidRequest, ShowAlgorithmByUuidResponse> showAlgorithmByUuidAsyncInvoker(
         ShowAlgorithmByUuidRequest request) {
         return new AsyncInvoker<>(request, ModelArtsMeta.showAlgorithmByUuid, hcClient);
-    }
-
-    /**
-     * 查询委托授权状态
-     *
-     * 查询委托授权状态接口用于查询ModelArts服务的委托授权是否已开通。该接口适用于以下场景：当用户需要确认是否已开通ModelArts委托授权以进行后续操作（如模型训练、部署等）时，可通过此接口查询当前授权状态。使用该接口的前提条件是用户已登录系统且具有相应的查询权限。查询结果将返回委托授权的当前状态（已开通或未开通），若用户无权限查询或服务异常，接口将返回相应的错误信息。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request ShowAuthGrantRequest 请求对象
-     * @return CompletableFuture<ShowAuthGrantResponse>
-     */
-    public CompletableFuture<ShowAuthGrantResponse> showAuthGrantAsync(ShowAuthGrantRequest request) {
-        return hcClient.asyncInvokeHttp(request, ModelArtsMeta.showAuthGrant);
-    }
-
-    /**
-     * 查询委托授权状态
-     *
-     * 查询委托授权状态接口用于查询ModelArts服务的委托授权是否已开通。该接口适用于以下场景：当用户需要确认是否已开通ModelArts委托授权以进行后续操作（如模型训练、部署等）时，可通过此接口查询当前授权状态。使用该接口的前提条件是用户已登录系统且具有相应的查询权限。查询结果将返回委托授权的当前状态（已开通或未开通），若用户无权限查询或服务异常，接口将返回相应的错误信息。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request ShowAuthGrantRequest 请求对象
-     * @return AsyncInvoker<ShowAuthGrantRequest, ShowAuthGrantResponse>
-     */
-    public AsyncInvoker<ShowAuthGrantRequest, ShowAuthGrantResponse> showAuthGrantAsyncInvoker(
-        ShowAuthGrantRequest request) {
-        return new AsyncInvoker<>(request, ModelArtsMeta.showAuthGrant, hcClient);
     }
 
     /**
@@ -7558,36 +7204,6 @@ public class ModelArtsAsyncClient {
     }
 
     /**
-     * Lite Server解绑EIP
-     *
-     * Lite Server解绑EIP
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request UnbindDevServerPublicIPRequest 请求对象
-     * @return CompletableFuture<UnbindDevServerPublicIPResponse>
-     */
-    public CompletableFuture<UnbindDevServerPublicIPResponse> unbindDevServerPublicIPAsync(
-        UnbindDevServerPublicIPRequest request) {
-        return hcClient.asyncInvokeHttp(request, ModelArtsMeta.unbindDevServerPublicIP);
-    }
-
-    /**
-     * Lite Server解绑EIP
-     *
-     * Lite Server解绑EIP
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request UnbindDevServerPublicIPRequest 请求对象
-     * @return AsyncInvoker<UnbindDevServerPublicIPRequest, UnbindDevServerPublicIPResponse>
-     */
-    public AsyncInvoker<UnbindDevServerPublicIPRequest, UnbindDevServerPublicIPResponse> unbindDevServerPublicIPAsyncInvoker(
-        UnbindDevServerPublicIPRequest request) {
-        return new AsyncInvoker<>(request, ModelArtsMeta.unbindDevServerPublicIP, hcClient);
-    }
-
-    /**
      * 解绑应用密钥
      *
      * 本接口用于将已绑定的apikey从指定服务中解绑，适用于需要撤销某个apikey对特定服务的访问权限的场景。调用此接口前，确保已获取到需要解绑的apikey，并确认该apikey当前绑定在指定服务上。解绑成功后，该apikey将不再对指定服务生效，但仍可继续用于其他服务。如果尝试解绑不存在或未绑定到指定服务的apikey，将返回相应的异常信息，提示用户检查apikey的有效性和绑定状态。
@@ -7941,35 +7557,6 @@ public class ModelArtsAsyncClient {
     public AsyncInvoker<ValidateTrainingJobNameRequest, ValidateTrainingJobNameResponse> validateTrainingJobNameAsyncInvoker(
         ValidateTrainingJobNameRequest request) {
         return new AsyncInvoker<>(request, ModelArtsMeta.validateTrainingJobName, hcClient);
-    }
-
-    /**
-     * 校验委托使用权限
-     *
-     * 校验当前用户是否有权使用指定委托，仅支持委托给ModelArts服务的委托，通过PDP5的iam:agencies:pass鉴权判定
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request VerifyAgencyRequest 请求对象
-     * @return CompletableFuture<VerifyAgencyResponse>
-     */
-    public CompletableFuture<VerifyAgencyResponse> verifyAgencyAsync(VerifyAgencyRequest request) {
-        return hcClient.asyncInvokeHttp(request, ModelArtsMeta.verifyAgency);
-    }
-
-    /**
-     * 校验委托使用权限
-     *
-     * 校验当前用户是否有权使用指定委托，仅支持委托给ModelArts服务的委托，通过PDP5的iam:agencies:pass鉴权判定
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request VerifyAgencyRequest 请求对象
-     * @return AsyncInvoker<VerifyAgencyRequest, VerifyAgencyResponse>
-     */
-    public AsyncInvoker<VerifyAgencyRequest, VerifyAgencyResponse> verifyAgencyAsyncInvoker(
-        VerifyAgencyRequest request) {
-        return new AsyncInvoker<>(request, ModelArtsMeta.verifyAgency, hcClient);
     }
 
     /**

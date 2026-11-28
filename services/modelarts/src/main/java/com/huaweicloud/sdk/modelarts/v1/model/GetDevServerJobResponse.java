@@ -17,12 +17,12 @@ public class GetDevServerJobResponse extends SdkResponse {
     @JsonInclude(JsonInclude.Include.NON_NULL)
     @JsonProperty(value = "create_at")
 
-    private Long createAt;
+    private String createAt;
 
     @JsonInclude(JsonInclude.Include.NON_NULL)
     @JsonProperty(value = "update_at")
 
-    private Long updateAt;
+    private String updateAt;
 
     @JsonInclude(JsonInclude.Include.NON_NULL)
     @JsonProperty(value = "id")
@@ -74,7 +74,7 @@ public class GetDevServerJobResponse extends SdkResponse {
 
     private String description;
 
-    public GetDevServerJobResponse withCreateAt(Long createAt) {
+    public GetDevServerJobResponse withCreateAt(String createAt) {
         this.createAt = createAt;
         return this;
     }
@@ -83,15 +83,15 @@ public class GetDevServerJobResponse extends SdkResponse {
      * **参数解释**：创建时间。 **取值范围**：不涉及。
      * @return createAt
      */
-    public Long getCreateAt() {
+    public String getCreateAt() {
         return createAt;
     }
 
-    public void setCreateAt(Long createAt) {
+    public void setCreateAt(String createAt) {
         this.createAt = createAt;
     }
 
-    public GetDevServerJobResponse withUpdateAt(Long updateAt) {
+    public GetDevServerJobResponse withUpdateAt(String updateAt) {
         this.updateAt = updateAt;
         return this;
     }
@@ -100,11 +100,11 @@ public class GetDevServerJobResponse extends SdkResponse {
      * **参数解释**：更新时间。 **取值范围**：不涉及。
      * @return updateAt
      */
-    public Long getUpdateAt() {
+    public String getUpdateAt() {
         return updateAt;
     }
 
-    public void setUpdateAt(Long updateAt) {
+    public void setUpdateAt(String updateAt) {
         this.updateAt = updateAt;
     }
 

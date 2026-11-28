@@ -4,6 +4,7 @@ import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import com.huaweicloud.sdk.core.SdkResponse;
 
+import java.math.BigDecimal;
 import java.util.Objects;
 
 /**
@@ -19,7 +20,7 @@ public class ChangePaymentModeNewResponse extends SdkResponse {
     @JsonInclude(JsonInclude.Include.NON_NULL)
     @JsonProperty(value = "can_set_free_time")
 
-    private Long canSetFreeTime;
+    private BigDecimal canSetFreeTime;
 
     @JsonInclude(JsonInclude.Include.NON_NULL)
     @JsonProperty(value = "error_msg")
@@ -43,7 +44,7 @@ public class ChangePaymentModeNewResponse extends SdkResponse {
         this.success = success;
     }
 
-    public ChangePaymentModeNewResponse withCanSetFreeTime(Long canSetFreeTime) {
+    public ChangePaymentModeNewResponse withCanSetFreeTime(BigDecimal canSetFreeTime) {
         this.canSetFreeTime = canSetFreeTime;
         return this;
     }
@@ -52,11 +53,11 @@ public class ChangePaymentModeNewResponse extends SdkResponse {
      * 可恢复为免费实例的时间
      * @return canSetFreeTime
      */
-    public Long getCanSetFreeTime() {
+    public BigDecimal getCanSetFreeTime() {
         return canSetFreeTime;
     }
 
-    public void setCanSetFreeTime(Long canSetFreeTime) {
+    public void setCanSetFreeTime(BigDecimal canSetFreeTime) {
         this.canSetFreeTime = canSetFreeTime;
     }
 

@@ -36,6 +36,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.ForkJoinPool;
+import java.util.concurrent.TimeUnit;
 
 /**
  * @author HuaweiCloud_SDK
@@ -44,6 +45,8 @@ public class HttpConfig {
     private static final int DEFAULT_CONNECTION_TIMEOUT = 60;
 
     private static final int DEFAULT_READ_TIMEOUT = 120;
+
+    private TimeUnit timeUnit = TimeUnit.SECONDS;
 
     private int connectionTimeout = DEFAULT_CONNECTION_TIMEOUT;
 
@@ -447,5 +450,13 @@ public class HttpConfig {
 
     private static class DefaultExecutorHolder {
         private static final ExecutorService INSTANCE = new ForkJoinPool();
+    }
+
+    public TimeUnit getTimeUnit() {
+        return timeUnit;
+    }
+
+    public void setTimeUnit(TimeUnit timeUnit) {
+        this.timeUnit = timeUnit;
     }
 }

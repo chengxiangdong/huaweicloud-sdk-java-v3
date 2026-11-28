@@ -6,8 +6,6 @@ import com.huaweicloud.sdk.agentarts.v1.model.BatchAddOpsEvaluationTaskCustomLab
 import com.huaweicloud.sdk.agentarts.v1.model.BatchAddOpsEvaluationTaskCustomLabelsResponse;
 import com.huaweicloud.sdk.agentarts.v1.model.BatchCreateCoreGatewayTagsRequest;
 import com.huaweicloud.sdk.agentarts.v1.model.BatchCreateCoreGatewayTagsResponse;
-import com.huaweicloud.sdk.agentarts.v1.model.BatchCreateCustomModelProviderTagsRequest;
-import com.huaweicloud.sdk.agentarts.v1.model.BatchCreateCustomModelProviderTagsResponse;
 import com.huaweicloud.sdk.agentarts.v1.model.BatchCreateOpsAgentTuningTaskTagsRequest;
 import com.huaweicloud.sdk.agentarts.v1.model.BatchCreateOpsAgentTuningTaskTagsResponse;
 import com.huaweicloud.sdk.agentarts.v1.model.BatchCreateOpsAnalysisTaskTagsRequest;
@@ -24,8 +22,6 @@ import com.huaweicloud.sdk.agentarts.v1.model.BatchCreateOpsModelTuningTaskTagsR
 import com.huaweicloud.sdk.agentarts.v1.model.BatchCreateOpsModelTuningTaskTagsResponse;
 import com.huaweicloud.sdk.agentarts.v1.model.BatchDeleteCoreGatewayTagsRequest;
 import com.huaweicloud.sdk.agentarts.v1.model.BatchDeleteCoreGatewayTagsResponse;
-import com.huaweicloud.sdk.agentarts.v1.model.BatchDeleteCustomModelProviderTagsRequest;
-import com.huaweicloud.sdk.agentarts.v1.model.BatchDeleteCustomModelProviderTagsResponse;
 import com.huaweicloud.sdk.agentarts.v1.model.BatchDeleteOpsAgentTuningTaskTagsRequest;
 import com.huaweicloud.sdk.agentarts.v1.model.BatchDeleteOpsAgentTuningTaskTagsResponse;
 import com.huaweicloud.sdk.agentarts.v1.model.BatchDeleteOpsAnalysisTaskTagsRequest;
@@ -166,8 +162,6 @@ import com.huaweicloud.sdk.agentarts.v1.model.InvokeOpsFineGrainedEvaluationRequ
 import com.huaweicloud.sdk.agentarts.v1.model.InvokeOpsFineGrainedEvaluationResponse;
 import com.huaweicloud.sdk.agentarts.v1.model.ListAllCoreGatewayTagsRequest;
 import com.huaweicloud.sdk.agentarts.v1.model.ListAllCoreGatewayTagsResponse;
-import com.huaweicloud.sdk.agentarts.v1.model.ListAllCustomModelProviderTagsRequest;
-import com.huaweicloud.sdk.agentarts.v1.model.ListAllCustomModelProviderTagsResponse;
 import com.huaweicloud.sdk.agentarts.v1.model.ListAllOpsAgentTuningTaskTagsRequest;
 import com.huaweicloud.sdk.agentarts.v1.model.ListAllOpsAgentTuningTaskTagsResponse;
 import com.huaweicloud.sdk.agentarts.v1.model.ListAllOpsAnalysisTaskTagsRequest;
@@ -216,14 +210,12 @@ import com.huaweicloud.sdk.agentarts.v1.model.ListCoreSpacesRequest;
 import com.huaweicloud.sdk.agentarts.v1.model.ListCoreSpacesResponse;
 import com.huaweicloud.sdk.agentarts.v1.model.ListCustomModelProviderModelsRequest;
 import com.huaweicloud.sdk.agentarts.v1.model.ListCustomModelProviderModelsResponse;
-import com.huaweicloud.sdk.agentarts.v1.model.ListCustomModelProviderTagsRequest;
-import com.huaweicloud.sdk.agentarts.v1.model.ListCustomModelProviderTagsResponse;
-import com.huaweicloud.sdk.agentarts.v1.model.ListCustomModelProvidersByTagsRequest;
-import com.huaweicloud.sdk.agentarts.v1.model.ListCustomModelProvidersByTagsResponse;
 import com.huaweicloud.sdk.agentarts.v1.model.ListCustomModelProvidersRequest;
 import com.huaweicloud.sdk.agentarts.v1.model.ListCustomModelProvidersResponse;
 import com.huaweicloud.sdk.agentarts.v1.model.ListModelManagementQuotasRequest;
 import com.huaweicloud.sdk.agentarts.v1.model.ListModelManagementQuotasResponse;
+import com.huaweicloud.sdk.agentarts.v1.model.ListModelProxiesRequest;
+import com.huaweicloud.sdk.agentarts.v1.model.ListModelProxiesResponse;
 import com.huaweicloud.sdk.agentarts.v1.model.ListOpsAgentLogRequest;
 import com.huaweicloud.sdk.agentarts.v1.model.ListOpsAgentLogResponse;
 import com.huaweicloud.sdk.agentarts.v1.model.ListOpsAgentMetricLabelValuesRequest;
@@ -352,8 +344,6 @@ import com.huaweicloud.sdk.agentarts.v1.model.ShowCoreSpaceRequest;
 import com.huaweicloud.sdk.agentarts.v1.model.ShowCoreSpaceResponse;
 import com.huaweicloud.sdk.agentarts.v1.model.ShowCustomModelProviderModelRequest;
 import com.huaweicloud.sdk.agentarts.v1.model.ShowCustomModelProviderModelResponse;
-import com.huaweicloud.sdk.agentarts.v1.model.ShowCustomModelProviderNumsByTagsRequest;
-import com.huaweicloud.sdk.agentarts.v1.model.ShowCustomModelProviderNumsByTagsResponse;
 import com.huaweicloud.sdk.agentarts.v1.model.ShowCustomModelProviderRequest;
 import com.huaweicloud.sdk.agentarts.v1.model.ShowCustomModelProviderResponse;
 import com.huaweicloud.sdk.agentarts.v1.model.ShowOpsAgentMetricGaugeRequest;
@@ -474,8 +464,6 @@ import com.huaweicloud.sdk.agentarts.v1.model.UpdateCustomModelProviderModelRequ
 import com.huaweicloud.sdk.agentarts.v1.model.UpdateCustomModelProviderModelResponse;
 import com.huaweicloud.sdk.agentarts.v1.model.UpdateCustomModelProviderRequest;
 import com.huaweicloud.sdk.agentarts.v1.model.UpdateCustomModelProviderResponse;
-import com.huaweicloud.sdk.agentarts.v1.model.UpdateModelProxyRequest;
-import com.huaweicloud.sdk.agentarts.v1.model.UpdateModelProxyResponse;
 import com.huaweicloud.sdk.agentarts.v1.model.UpdateOpsAgentObservationRequest;
 import com.huaweicloud.sdk.agentarts.v1.model.UpdateOpsAgentObservationResponse;
 import com.huaweicloud.sdk.agentarts.v1.model.UpdateOpsAgentTuningTaskRequest;
@@ -543,36 +531,6 @@ public class AgentArtsClient {
     }
 
     /**
-     * 批量添加模型提供商标签
-     *
-     * 批量添加模型提供商标签。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request BatchCreateCustomModelProviderTagsRequest 请求对象
-     * @return BatchCreateCustomModelProviderTagsResponse
-     */
-    public BatchCreateCustomModelProviderTagsResponse batchCreateCustomModelProviderTags(
-        BatchCreateCustomModelProviderTagsRequest request) {
-        return hcClient.syncInvokeHttp(request, AgentArtsMeta.batchCreateCustomModelProviderTags);
-    }
-
-    /**
-     * 批量添加模型提供商标签
-     *
-     * 批量添加模型提供商标签。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request BatchCreateCustomModelProviderTagsRequest 请求对象
-     * @return SyncInvoker<BatchCreateCustomModelProviderTagsRequest, BatchCreateCustomModelProviderTagsResponse>
-     */
-    public SyncInvoker<BatchCreateCustomModelProviderTagsRequest, BatchCreateCustomModelProviderTagsResponse> batchCreateCustomModelProviderTagsInvoker(
-        BatchCreateCustomModelProviderTagsRequest request) {
-        return new SyncInvoker<>(request, AgentArtsMeta.batchCreateCustomModelProviderTags, hcClient);
-    }
-
-    /**
      * 批量删除网关标签
      *
      * 批量删除网关标签。
@@ -599,36 +557,6 @@ public class AgentArtsClient {
     public SyncInvoker<BatchDeleteCoreGatewayTagsRequest, BatchDeleteCoreGatewayTagsResponse> batchDeleteCoreGatewayTagsInvoker(
         BatchDeleteCoreGatewayTagsRequest request) {
         return new SyncInvoker<>(request, AgentArtsMeta.batchDeleteCoreGatewayTags, hcClient);
-    }
-
-    /**
-     * 批量删除模型提供商标签
-     *
-     * 批量删除模型提供商标签。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request BatchDeleteCustomModelProviderTagsRequest 请求对象
-     * @return BatchDeleteCustomModelProviderTagsResponse
-     */
-    public BatchDeleteCustomModelProviderTagsResponse batchDeleteCustomModelProviderTags(
-        BatchDeleteCustomModelProviderTagsRequest request) {
-        return hcClient.syncInvokeHttp(request, AgentArtsMeta.batchDeleteCustomModelProviderTags);
-    }
-
-    /**
-     * 批量删除模型提供商标签
-     *
-     * 批量删除模型提供商标签。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request BatchDeleteCustomModelProviderTagsRequest 请求对象
-     * @return SyncInvoker<BatchDeleteCustomModelProviderTagsRequest, BatchDeleteCustomModelProviderTagsResponse>
-     */
-    public SyncInvoker<BatchDeleteCustomModelProviderTagsRequest, BatchDeleteCustomModelProviderTagsResponse> batchDeleteCustomModelProviderTagsInvoker(
-        BatchDeleteCustomModelProviderTagsRequest request) {
-        return new SyncInvoker<>(request, AgentArtsMeta.batchDeleteCustomModelProviderTags, hcClient);
     }
 
     /**
@@ -1425,36 +1353,6 @@ public class AgentArtsClient {
     }
 
     /**
-     * 查询账号下所有模型提供商标签列表
-     *
-     * 查询账号下所有模型提供商标签列表。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request ListAllCustomModelProviderTagsRequest 请求对象
-     * @return ListAllCustomModelProviderTagsResponse
-     */
-    public ListAllCustomModelProviderTagsResponse listAllCustomModelProviderTags(
-        ListAllCustomModelProviderTagsRequest request) {
-        return hcClient.syncInvokeHttp(request, AgentArtsMeta.listAllCustomModelProviderTags);
-    }
-
-    /**
-     * 查询账号下所有模型提供商标签列表
-     *
-     * 查询账号下所有模型提供商标签列表。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request ListAllCustomModelProviderTagsRequest 请求对象
-     * @return SyncInvoker<ListAllCustomModelProviderTagsRequest, ListAllCustomModelProviderTagsResponse>
-     */
-    public SyncInvoker<ListAllCustomModelProviderTagsRequest, ListAllCustomModelProviderTagsResponse> listAllCustomModelProviderTagsInvoker(
-        ListAllCustomModelProviderTagsRequest request) {
-        return new SyncInvoker<>(request, AgentArtsMeta.listAllCustomModelProviderTags, hcClient);
-    }
-
-    /**
      * 查询代码解释器列表
      *
      * 该API用于查询代码解释器列表。
@@ -2043,35 +1941,6 @@ public class AgentArtsClient {
     }
 
     /**
-     * 查询模型提供商标签列表
-     *
-     * 查询模型提供商标签列表。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request ListCustomModelProviderTagsRequest 请求对象
-     * @return ListCustomModelProviderTagsResponse
-     */
-    public ListCustomModelProviderTagsResponse listCustomModelProviderTags(ListCustomModelProviderTagsRequest request) {
-        return hcClient.syncInvokeHttp(request, AgentArtsMeta.listCustomModelProviderTags);
-    }
-
-    /**
-     * 查询模型提供商标签列表
-     *
-     * 查询模型提供商标签列表。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request ListCustomModelProviderTagsRequest 请求对象
-     * @return SyncInvoker<ListCustomModelProviderTagsRequest, ListCustomModelProviderTagsResponse>
-     */
-    public SyncInvoker<ListCustomModelProviderTagsRequest, ListCustomModelProviderTagsResponse> listCustomModelProviderTagsInvoker(
-        ListCustomModelProviderTagsRequest request) {
-        return new SyncInvoker<>(request, AgentArtsMeta.listCustomModelProviderTags, hcClient);
-    }
-
-    /**
      * 列出所有模型提供商
      *
      * 检索所有模型提供商，支持可选的过滤和分页功能。
@@ -2101,39 +1970,9 @@ public class AgentArtsClient {
     }
 
     /**
-     * 根据标签查询模型提供商列表
-     *
-     * 根据标签过滤条件查询模型提供商列表。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request ListCustomModelProvidersByTagsRequest 请求对象
-     * @return ListCustomModelProvidersByTagsResponse
-     */
-    public ListCustomModelProvidersByTagsResponse listCustomModelProvidersByTags(
-        ListCustomModelProvidersByTagsRequest request) {
-        return hcClient.syncInvokeHttp(request, AgentArtsMeta.listCustomModelProvidersByTags);
-    }
-
-    /**
-     * 根据标签查询模型提供商列表
-     *
-     * 根据标签过滤条件查询模型提供商列表。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request ListCustomModelProvidersByTagsRequest 请求对象
-     * @return SyncInvoker<ListCustomModelProvidersByTagsRequest, ListCustomModelProvidersByTagsResponse>
-     */
-    public SyncInvoker<ListCustomModelProvidersByTagsRequest, ListCustomModelProvidersByTagsResponse> listCustomModelProvidersByTagsInvoker(
-        ListCustomModelProvidersByTagsRequest request) {
-        return new SyncInvoker<>(request, AgentArtsMeta.listCustomModelProvidersByTags, hcClient);
-    }
-
-    /**
      * 查询模型管理配额
      *
-     * 获取当前认证账号的模型提供商、模型代理、模型服务的有效配额信息，包括配额类型、最小值、最大值、配额值和已使用数量。
+     * 获取当前认证账号的模型提供商、模型代理、模型的有效配额信息，包括配额类型、最小值、最大值、配额值和已使用数量。
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -2147,7 +1986,7 @@ public class AgentArtsClient {
     /**
      * 查询模型管理配额
      *
-     * 获取当前认证账号的模型提供商、模型代理、模型服务的有效配额信息，包括配额类型、最小值、最大值、配额值和已使用数量。
+     * 获取当前认证账号的模型提供商、模型代理、模型的有效配额信息，包括配额类型、最小值、最大值、配额值和已使用数量。
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -2157,6 +1996,35 @@ public class AgentArtsClient {
     public SyncInvoker<ListModelManagementQuotasRequest, ListModelManagementQuotasResponse> listModelManagementQuotasInvoker(
         ListModelManagementQuotasRequest request) {
         return new SyncInvoker<>(request, AgentArtsMeta.listModelManagementQuotas, hcClient);
+    }
+
+    /**
+     * 列出所有模型代理
+     *
+     * 列出所有模型代理。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param request ListModelProxiesRequest 请求对象
+     * @return ListModelProxiesResponse
+     */
+    public ListModelProxiesResponse listModelProxies(ListModelProxiesRequest request) {
+        return hcClient.syncInvokeHttp(request, AgentArtsMeta.listModelProxies);
+    }
+
+    /**
+     * 列出所有模型代理
+     *
+     * 列出所有模型代理。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param request ListModelProxiesRequest 请求对象
+     * @return SyncInvoker<ListModelProxiesRequest, ListModelProxiesResponse>
+     */
+    public SyncInvoker<ListModelProxiesRequest, ListModelProxiesResponse> listModelProxiesInvoker(
+        ListModelProxiesRequest request) {
+        return new SyncInvoker<>(request, AgentArtsMeta.listModelProxies, hcClient);
     }
 
     /**
@@ -2586,36 +2454,6 @@ public class AgentArtsClient {
     }
 
     /**
-     * 根据标签查询模型提供商数量
-     *
-     * 根据标签查询模型提供商数量。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request ShowCustomModelProviderNumsByTagsRequest 请求对象
-     * @return ShowCustomModelProviderNumsByTagsResponse
-     */
-    public ShowCustomModelProviderNumsByTagsResponse showCustomModelProviderNumsByTags(
-        ShowCustomModelProviderNumsByTagsRequest request) {
-        return hcClient.syncInvokeHttp(request, AgentArtsMeta.showCustomModelProviderNumsByTags);
-    }
-
-    /**
-     * 根据标签查询模型提供商数量
-     *
-     * 根据标签查询模型提供商数量。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request ShowCustomModelProviderNumsByTagsRequest 请求对象
-     * @return SyncInvoker<ShowCustomModelProviderNumsByTagsRequest, ShowCustomModelProviderNumsByTagsResponse>
-     */
-    public SyncInvoker<ShowCustomModelProviderNumsByTagsRequest, ShowCustomModelProviderNumsByTagsResponse> showCustomModelProviderNumsByTagsInvoker(
-        ShowCustomModelProviderNumsByTagsRequest request) {
-        return new SyncInvoker<>(request, AgentArtsMeta.showCustomModelProviderNumsByTags, hcClient);
-    }
-
-    /**
      * 同步网关目标工具列表
      *
      * 同步网关目标工具列表，同步状态可通过查询目标详情查询。
@@ -2972,38 +2810,9 @@ public class AgentArtsClient {
     }
 
     /**
-     * 修改模型代理
+     * 同步agent信息
      *
-     * 修改模型代理。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request UpdateModelProxyRequest 请求对象
-     * @return UpdateModelProxyResponse
-     */
-    public UpdateModelProxyResponse updateModelProxy(UpdateModelProxyRequest request) {
-        return hcClient.syncInvokeHttp(request, AgentArtsMeta.updateModelProxy);
-    }
-
-    /**
-     * 修改模型代理
-     *
-     * 修改模型代理。
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request UpdateModelProxyRequest 请求对象
-     * @return SyncInvoker<UpdateModelProxyRequest, UpdateModelProxyResponse>
-     */
-    public SyncInvoker<UpdateModelProxyRequest, UpdateModelProxyResponse> updateModelProxyInvoker(
-        UpdateModelProxyRequest request) {
-        return new SyncInvoker<>(request, AgentArtsMeta.updateModelProxy, hcClient);
-    }
-
-    /**
-     * 将智能体信息同步至观测页面
-     *
-     * 将智能体信息同步至观测页面
+     * 同步agent信息
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -3015,9 +2824,9 @@ public class AgentArtsClient {
     }
 
     /**
-     * 将智能体信息同步至观测页面
+     * 同步agent信息
      *
-     * 将智能体信息同步至观测页面
+     * 同步agent信息
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -3030,9 +2839,9 @@ public class AgentArtsClient {
     }
 
     /**
-     * 将智能体信息在观测页面删除
+     * 删除agent可观测信息
      *
-     * 将智能体信息在观测页面删除
+     * 删除agent可观测信息
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -3044,9 +2853,9 @@ public class AgentArtsClient {
     }
 
     /**
-     * 将智能体信息在观测页面删除
+     * 删除agent可观测信息
      *
-     * 将智能体信息在观测页面删除
+     * 删除agent可观测信息
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -3059,39 +2868,9 @@ public class AgentArtsClient {
     }
 
     /**
-     * 查询组件列表，包括工具，模型，skill列表
+     * 查询智能体可观测信息列表接口
      *
-     * 查询组件列表，包括工具，模型，skill列表
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request ListOpsAgentMetricLabelValuesRequest 请求对象
-     * @return ListOpsAgentMetricLabelValuesResponse
-     */
-    public ListOpsAgentMetricLabelValuesResponse listOpsAgentMetricLabelValues(
-        ListOpsAgentMetricLabelValuesRequest request) {
-        return hcClient.syncInvokeHttp(request, AgentArtsMeta.listOpsAgentMetricLabelValues);
-    }
-
-    /**
-     * 查询组件列表，包括工具，模型，skill列表
-     *
-     * 查询组件列表，包括工具，模型，skill列表
-     * 
-     * Please refer to HUAWEI cloud API Explorer for details.
-     *
-     * @param request ListOpsAgentMetricLabelValuesRequest 请求对象
-     * @return SyncInvoker<ListOpsAgentMetricLabelValuesRequest, ListOpsAgentMetricLabelValuesResponse>
-     */
-    public SyncInvoker<ListOpsAgentMetricLabelValuesRequest, ListOpsAgentMetricLabelValuesResponse> listOpsAgentMetricLabelValuesInvoker(
-        ListOpsAgentMetricLabelValuesRequest request) {
-        return new SyncInvoker<>(request, AgentArtsMeta.listOpsAgentMetricLabelValues, hcClient);
-    }
-
-    /**
-     * 查询智能体列表
-     *
-     * 查询智能体列表
+     * 查询应用列表接口
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -3103,9 +2882,9 @@ public class AgentArtsClient {
     }
 
     /**
-     * 查询智能体列表
+     * 查询智能体可观测信息列表接口
      *
-     * 查询智能体列表
+     * 查询应用列表接口
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -3118,9 +2897,9 @@ public class AgentArtsClient {
     }
 
     /**
-     * 更新智能体信息
+     * 更新agent可观测信息
      *
-     * 更新智能体信息
+     * 更新agent可观测信息
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -3132,9 +2911,9 @@ public class AgentArtsClient {
     }
 
     /**
-     * 更新智能体信息
+     * 更新agent可观测信息
      *
-     * 更新智能体信息
+     * 更新agent可观测信息
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -6426,6 +6205,36 @@ public class AgentArtsClient {
     }
 
     /**
+     * 查询组件列表，包括工具，模型，skill列表
+     *
+     * 查询组件列表，包括工具，模型，skill列表
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param request ListOpsAgentMetricLabelValuesRequest 请求对象
+     * @return ListOpsAgentMetricLabelValuesResponse
+     */
+    public ListOpsAgentMetricLabelValuesResponse listOpsAgentMetricLabelValues(
+        ListOpsAgentMetricLabelValuesRequest request) {
+        return hcClient.syncInvokeHttp(request, AgentArtsMeta.listOpsAgentMetricLabelValues);
+    }
+
+    /**
+     * 查询组件列表，包括工具，模型，skill列表
+     *
+     * 查询组件列表，包括工具，模型，skill列表
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param request ListOpsAgentMetricLabelValuesRequest 请求对象
+     * @return SyncInvoker<ListOpsAgentMetricLabelValuesRequest, ListOpsAgentMetricLabelValuesResponse>
+     */
+    public SyncInvoker<ListOpsAgentMetricLabelValuesRequest, ListOpsAgentMetricLabelValuesResponse> listOpsAgentMetricLabelValuesInvoker(
+        ListOpsAgentMetricLabelValuesRequest request) {
+        return new SyncInvoker<>(request, AgentArtsMeta.listOpsAgentMetricLabelValues, hcClient);
+    }
+
+    /**
      * 查询调用链span指标
      *
      * 查询调用链span指标
@@ -6455,9 +6264,9 @@ public class AgentArtsClient {
     }
 
     /**
-     * 查询时间范围内智能体的总数、草稿数、发布态数
+     * 查询时间范围内智能体的总数 草稿数 发布态数
      *
-     * 查询时间范围内智能体的总数、草稿数、发布态数
+     * 查询时间范围内智能体的总数 草稿数 发布态数
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -6469,9 +6278,9 @@ public class AgentArtsClient {
     }
 
     /**
-     * 查询时间范围内智能体的总数、草稿数、发布态数
+     * 查询时间范围内智能体的总数 草稿数 发布态数
      *
-     * 查询时间范围内智能体的总数、草稿数、发布态数
+     * 查询时间范围内智能体的总数 草稿数 发布态数
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -6484,7 +6293,7 @@ public class AgentArtsClient {
     }
 
     /**
-     * 查询指标的数据
+     * 查询单个指标的仪表盘接口
      *
      * 查询单个指标的仪表盘接口
      * 
@@ -6498,7 +6307,7 @@ public class AgentArtsClient {
     }
 
     /**
-     * 查询指标的数据
+     * 查询单个指标的仪表盘接口
      *
      * 查询单个指标的仪表盘接口
      * 
@@ -7199,9 +7008,9 @@ public class AgentArtsClient {
     }
 
     /**
-     * 查询租户关联的AOM /APM /LTS信息
+     * 查询租户关联的AOM APM LTS信息
      *
-     * 查询租户关联的AOM /APM /LTS信息
+     * 查询租户关联的AOM APM LTS信息
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -7213,9 +7022,9 @@ public class AgentArtsClient {
     }
 
     /**
-     * 查询租户关联的AOM /APM /LTS信息
+     * 查询租户关联的AOM APM LTS信息
      *
-     * 查询租户关联的AOM /APM /LTS信息
+     * 查询租户关联的AOM APM LTS信息
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -7228,7 +7037,7 @@ public class AgentArtsClient {
     }
 
     /**
-     * 查询租户关联的LTS信息
+     * 查询租户关联的日志组日志流信息
      *
      * 查询租户关联的日志组日志流信息
      * 
@@ -7242,7 +7051,7 @@ public class AgentArtsClient {
     }
 
     /**
-     * 查询租户关联的LTS信息
+     * 查询租户关联的日志组日志流信息
      *
      * 查询租户关联的日志组日志流信息
      * 

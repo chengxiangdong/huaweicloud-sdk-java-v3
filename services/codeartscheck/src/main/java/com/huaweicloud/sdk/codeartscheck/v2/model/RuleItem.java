@@ -46,7 +46,7 @@ public class RuleItem {
     @JsonInclude(JsonInclude.Include.NON_NULL)
     @JsonProperty(value = "rule_config_list")
 
-    private List<RuleConfigParam> ruleConfigList = null;
+    private List<RuleConfig> ruleConfigList = null;
 
     public RuleItem withRuleId(String ruleId) {
         this.ruleId = ruleId;
@@ -54,7 +54,7 @@ public class RuleItem {
     }
 
     /**
-     * **参数解释:** 规则ID。 **取值范围:** 32位ID。
+     * 规则id
      * @return ruleId
      */
     public String getRuleId() {
@@ -71,7 +71,7 @@ public class RuleItem {
     }
 
     /**
-     * **参数解释:** 规则所属语言。 **取值范围:** 当前支持的语言有： - ARKTS - C# - CANGJIE - C++ - CSS - GO - HTML - JAVA - JAVASCRIPT - KOTLIN - LUA - PHP - PYTHON - RUST - SCALA - SHELL - SQL - TERRAFORM - TYPESCRIPT - AZURERESOURCEMANAGER - DOCKER - KUBERNETES
+     * 规则所属语言
      * @return ruleLanguage
      */
     public String getRuleLanguage() {
@@ -88,7 +88,7 @@ public class RuleItem {
     }
 
     /**
-     * **参数解释:** 规则名称。 **取值范围:** 不涉及。
+     * 规则名称
      * @return ruleName
      */
     public String getRuleName() {
@@ -105,7 +105,7 @@ public class RuleItem {
     }
 
     /**
-     * **参数解释:** 规则问题级别。 **取值范围：** - 0：致命。 - 1：严重。 - 2：一般。 - 3：提示。
+     * 规则问题级别
      * @return ruleSeverity
      */
     public String getRuleSeverity() {
@@ -122,7 +122,7 @@ public class RuleItem {
     }
 
     /**
-     * **参数解释:** 规则标签。 **取值范围:** - huawei - iso5055 - cert - cwe - top10 - top25 - misra - GJB - autosar - PCI DSS
+     * 规则标签
      * @return ruleTages
      */
     public String getRuleTages() {
@@ -139,7 +139,7 @@ public class RuleItem {
     }
 
     /**
-     * **参数解释:** 规则状态。 **取值范围:** - 0：未启用。 - 1：已启用。
+     * 规则状态0：未启用，1：已启用
      * @return checked
      */
     public String getChecked() {
@@ -150,12 +150,12 @@ public class RuleItem {
         this.checked = checked;
     }
 
-    public RuleItem withRuleConfigList(List<RuleConfigParam> ruleConfigList) {
+    public RuleItem withRuleConfigList(List<RuleConfig> ruleConfigList) {
         this.ruleConfigList = ruleConfigList;
         return this;
     }
 
-    public RuleItem addRuleConfigListItem(RuleConfigParam ruleConfigListItem) {
+    public RuleItem addRuleConfigListItem(RuleConfig ruleConfigListItem) {
         if (this.ruleConfigList == null) {
             this.ruleConfigList = new ArrayList<>();
         }
@@ -163,7 +163,7 @@ public class RuleItem {
         return this;
     }
 
-    public RuleItem withRuleConfigList(Consumer<List<RuleConfigParam>> ruleConfigListSetter) {
+    public RuleItem withRuleConfigList(Consumer<List<RuleConfig>> ruleConfigListSetter) {
         if (this.ruleConfigList == null) {
             this.ruleConfigList = new ArrayList<>();
         }
@@ -172,14 +172,14 @@ public class RuleItem {
     }
 
     /**
-     * **参数解释:** 规则配置参数阈值相关信息。
+     * 规则配置参数阈值相关信息
      * @return ruleConfigList
      */
-    public List<RuleConfigParam> getRuleConfigList() {
+    public List<RuleConfig> getRuleConfigList() {
         return ruleConfigList;
     }
 
-    public void setRuleConfigList(List<RuleConfigParam> ruleConfigList) {
+    public void setRuleConfigList(List<RuleConfig> ruleConfigList) {
         this.ruleConfigList = ruleConfigList;
     }
 

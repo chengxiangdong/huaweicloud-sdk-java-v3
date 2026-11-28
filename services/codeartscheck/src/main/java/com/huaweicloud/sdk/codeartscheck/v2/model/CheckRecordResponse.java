@@ -46,7 +46,7 @@ public class CheckRecordResponse extends SdkResponse {
     }
 
     /**
-     * **参数解释：** 每次扫描的各个问题级别的问题数量。
+     * 历史记录数据
      * @return data
      */
     public List<CheckRecordDataInfo> getData() {
@@ -63,7 +63,7 @@ public class CheckRecordResponse extends SdkResponse {
     }
 
     /**
-     * **参数解释：** 扫描次数总数。 **取值范围：** 不涉及。
+     * 总数
      * @return total
      */
     public Integer getTotal() {

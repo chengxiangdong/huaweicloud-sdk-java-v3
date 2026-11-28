@@ -46,7 +46,7 @@ public class ListRulesResponse extends SdkResponse {
     }
 
     /**
-     * **参数解释：** 规则信息。
+     * 规则信息
      * @return info
      */
     public List<RuleListItem> getInfo() {
@@ -63,7 +63,7 @@ public class ListRulesResponse extends SdkResponse {
     }
 
     /**
-     * **参数解释：** 总数。 **取值范围：** ≥0
+     * 总数
      * @return total
      */
     public Integer getTotal() {
