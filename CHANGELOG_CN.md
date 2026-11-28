@@ -1,4 +1,4 @@
-# 3.1.224 2026-11-12
+# 3.1.224.alpha 2026-11-12
 
 ### HuaweiCloud SDK AIDataLake
 
