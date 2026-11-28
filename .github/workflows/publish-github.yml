@@ -24,8 +24,10 @@ jobs:
           settings-path: ${{ github.workspace }}
       - name: Publish package
         run: |
-          mvn -B clean deploy -DskipTests -Dgpg.skip=true \
-            -DaltDeploymentRepository=github::https://maven.pkg.github.com/${{github.repository}} \ 
-            -s ${{ github.workspace }}/settings.xml
+          mvn -B clean deploy \
+            -DskipTests \
+            -Dgpg.skip=true \
+            -DaltDeploymentRepository="github::default::https://maven.pkg.github.com/${{ github.repository }}" \
+            -s "${{ github.workspace }}/settings.xml"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
