@@ -23,6 +23,9 @@ jobs:
           server-id: github        # 必须与 pom.xml 中 distributionManagement 的 id 一致
           settings-path: ${{ github.workspace }}
       - name: Publish package
-        run: mvn -B clean deploy -DskipTests -Dgpg.skip=true -DaltDeploymentRepository=github::https://maven.pkg.github.com/${{github.repository}}
+        run: |
+          mvn -B clean deploy -DskipTests -Dgpg.skip=true \
+            -DaltDeploymentRepository=github::https://maven.pkg.github.com/${{github.repository}} \ 
+            -s ${{ github.workspace }}/settings.xml
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
